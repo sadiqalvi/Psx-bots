@@ -1,0 +1,4560 @@
+{
+  "bot_id": "Psx2.2",
+  "timestamp": "2026-02-13T13:38:41.916108",
+  "cash": 305977.3704250016,
+  "positions": {
+    "ENGROH": {
+      "symbol": "ENGROH",
+      "qty": 427,
+      "avg_entry_price": 290.213725
+    },
+    "LUCK": {
+      "symbol": "LUCK",
+      "qty": 176,
+      "avg_entry_price": 466.66375
+    },
+    "SSGC": {
+      "symbol": "SSGC",
+      "qty": 1760,
+      "avg_entry_price": 32.831875
+    },
+    "NRL": {
+      "symbol": "NRL",
+      "qty": 11,
+      "avg_entry_price": 429.07
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "qty": 10,
+      "avg_entry_price": 484.2075
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "qty": 34,
+      "avg_entry_price": 146.30485
+    },
+    "SEARL": {
+      "symbol": "SEARL",
+      "qty": 42,
+      "avg_entry_price": 117.06192499999999
+    },
+    "OGDC": {
+      "symbol": "OGDC",
+      "qty": 17,
+      "avg_entry_price": 292.238775
+    },
+    "GHNI": {
+      "symbol": "GHNI",
+      "qty": 5,
+      "avg_entry_price": 952.375
+    },
+    "PAEL": {
+      "symbol": "PAEL",
+      "qty": 92,
+      "avg_entry_price": 54.135
+    },
+    "SAZEW": {
+      "symbol": "SAZEW",
+      "qty": 29,
+      "avg_entry_price": 2352.656975
+    },
+    "CPHL": {
+      "symbol": "CPHL",
+      "qty": 577,
+      "avg_entry_price": 90.48565
+    },
+    "GAL": {
+      "symbol": "GAL",
+      "qty": 92,
+      "avg_entry_price": 516.3476499999999
+    },
+    "ATRL": {
+      "symbol": "ATRL",
+      "qty": 50,
+      "avg_entry_price": 840.0949999999999
+    },
+    "PRL": {
+      "symbol": "PRL",
+      "qty": 1046,
+      "avg_entry_price": 36.089999999999996
+    },
+    "HUBC": {
+      "symbol": "HUBC",
+      "qty": 151,
+      "avg_entry_price": 222.28432499999997
+    },
+    "FCCL": {
+      "symbol": "FCCL",
+      "qty": 545,
+      "avg_entry_price": 54.826724999999996
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "qty": 45,
+      "avg_entry_price": 579.34475
+    }
+  },
+  "trades": [
+    {
+      "timestamp": "2026-01-26T01:42:30.205901",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 141,
+      "price": 883.8741749999999,
+      "cost": 124626.25867499999
+    },
+    {
+      "timestamp": "2026-01-26T01:42:30.468986",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 144,
+      "price": 652.44705,
+      "cost": 93952.3752
+    },
+    {
+      "timestamp": "2026-01-26T01:42:30.644352",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 316,
+      "price": 272.649925,
+      "cost": 86157.3763
+    },
+    {
+      "timestamp": "2026-01-26T01:42:30.810354",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 274,
+      "price": 278.424325,
+      "cost": 76288.26505
+    },
+    {
+      "timestamp": "2026-01-26T01:42:30.976111",
+      "symbol": "HUBC",
+      "side": "BUY",
+      "qty": 277,
+      "price": 244.820525,
+      "cost": 67815.285425
+    },
+    {
+      "timestamp": "2026-01-26T01:42:31.237935",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 184,
+      "price": 328.669625,
+      "cost": 60475.210999999996
+    },
+    {
+      "timestamp": "2026-01-26T01:42:31.399193",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 27,
+      "price": 1958.5241,
+      "cost": 52880.150700000006
+    },
+    {
+      "timestamp": "2026-01-26T01:42:31.569786",
+      "symbol": "FFL",
+      "side": "BUY",
+      "qty": 2107,
+      "price": 22.8971,
+      "cost": 48244.189699999995
+    },
+    {
+      "timestamp": "2026-01-27T09:37:41.589135",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 13.0,
+      "price": 2254.3899,
+      "proceeds": 29307.068700000003
+    },
+    {
+      "timestamp": "2026-01-27T09:37:41.806694",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 13.5,
+      "price": 2254.3899,
+      "proceeds": 30434.26365
+    },
+    {
+      "timestamp": "2026-01-27T09:37:41.894089",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 0.5,
+      "price": 2254.3899,
+      "proceeds": 1127.19495
+    },
+    {
+      "timestamp": "2026-01-27T09:58:14.989459",
+      "symbol": "FFC",
+      "side": "SELL",
+      "qty": 144.0,
+      "price": 655.5570000000001,
+      "proceeds": 94400.20800000001
+    },
+    {
+      "timestamp": "2026-01-27T10:18:29.983645",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 274.0,
+      "price": 268.078125,
+      "proceeds": 73453.40625
+    },
+    {
+      "timestamp": "2026-01-27T10:18:30.441087",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 33,
+      "price": 2250.6124999999997,
+      "cost": 74270.2125
+    },
+    {
+      "timestamp": "2026-01-27T10:18:30.615511",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 113,
+      "price": 664.15625,
+      "cost": 75049.65625
+    },
+    {
+      "timestamp": "2026-01-27T10:38:49.195824",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 33.0,
+      "price": 2268.315,
+      "proceeds": 74854.395
+    },
+    {
+      "timestamp": "2026-01-27T10:59:09.792036",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 32,
+      "price": 2283.6649249999996,
+      "cost": 73077.27759999999
+    },
+    {
+      "timestamp": "2026-01-27T12:00:24.323824",
+      "symbol": "FFL",
+      "side": "SELL",
+      "qty": 2107.0,
+      "price": 21.935025,
+      "proceeds": 46217.097675
+    },
+    {
+      "timestamp": "2026-01-27T12:20:50.889007",
+      "symbol": "FFC",
+      "side": "SELL",
+      "qty": 113.0,
+      "price": 662.34,
+      "proceeds": 74844.42
+    },
+    {
+      "timestamp": "2026-01-27T12:41:18.261294",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 111,
+      "price": 672.6775,
+      "cost": 74667.2025
+    },
+    {
+      "timestamp": "2026-01-27T12:41:18.422350",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 281,
+      "price": 266.66499999999996,
+      "cost": 74932.86499999999
+    },
+    {
+      "timestamp": "2026-01-27T12:41:18.585217",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 161,
+      "price": 456.81919999999997,
+      "cost": 73547.8912
+    },
+    {
+      "timestamp": "2026-01-27T12:41:18.752373",
+      "symbol": "EFERT",
+      "side": "BUY",
+      "qty": 239,
+      "price": 246.71524999999997,
+      "cost": 58964.944749999995
+    },
+    {
+      "timestamp": "2026-01-27T12:41:18.917933",
+      "symbol": "CNERGY",
+      "side": "BUY",
+      "qty": 5000,
+      "price": 7.79945,
+      "cost": 38997.25
+    },
+    {
+      "timestamp": "2026-01-27T13:01:37.387164",
+      "symbol": "FFC",
+      "side": "SELL",
+      "qty": 111.0,
+      "price": 676.80375,
+      "proceeds": 75125.21625
+    },
+    {
+      "timestamp": "2026-01-28T09:34:48.351707",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 141.0,
+      "price": 868.8225,
+      "proceeds": 122503.9725
+    },
+    {
+      "timestamp": "2026-01-28T09:34:48.969963",
+      "symbol": "HUBC",
+      "side": "SELL",
+      "qty": 277.0,
+      "price": 237.90375,
+      "proceeds": 65899.33875
+    },
+    {
+      "timestamp": "2026-01-28T09:34:49.592203",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 32.0,
+      "price": 2127.6675,
+      "proceeds": 68085.36
+    },
+    {
+      "timestamp": "2026-01-28T09:34:49.903468",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 281.0,
+      "price": 265.23525,
+      "proceeds": 74531.10525000001
+    },
+    {
+      "timestamp": "2026-01-28T09:34:50.212219",
+      "symbol": "NRL",
+      "side": "SELL",
+      "qty": 161.0,
+      "price": 445.88250000000005,
+      "proceeds": 71787.0825
+    },
+    {
+      "timestamp": "2026-01-28T09:34:50.520280",
+      "symbol": "EFERT",
+      "side": "SELL",
+      "qty": 239.0,
+      "price": 244.37752500000002,
+      "proceeds": 58406.228475
+    },
+    {
+      "timestamp": "2026-01-28T09:34:57.864320",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 172,
+      "price": 872.175,
+      "cost": 150014.1
+    },
+    {
+      "timestamp": "2026-01-28T09:34:58.034292",
+      "symbol": "HUBC",
+      "side": "BUY",
+      "qty": 628,
+      "price": 239.09625,
+      "cost": 150152.445
+    },
+    {
+      "timestamp": "2026-01-28T09:34:58.198746",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 175,
+      "price": 679.6949999999999,
+      "cost": 118946.62499999999
+    },
+    {
+      "timestamp": "2026-01-28T09:55:09.777067",
+      "symbol": "CNERGY",
+      "side": "SELL",
+      "qty": 5000.0,
+      "price": 7.740600000000001,
+      "proceeds": 38703.0
+    },
+    {
+      "timestamp": "2026-01-28T09:55:17.872390",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 316.0,
+      "price": 274.61175000000003,
+      "proceeds": 86777.31300000001
+    },
+    {
+      "timestamp": "2026-01-28T10:15:40.267815",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 184.0,
+      "price": 332.157525,
+      "proceeds": 61116.9846
+    },
+    {
+      "timestamp": "2026-01-28T10:35:56.653388",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 172.0,
+      "price": 870.8175,
+      "proceeds": 149780.61
+    },
+    {
+      "timestamp": "2026-01-28T10:56:12.253684",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 541,
+      "price": 277.6925,
+      "cost": 150231.6425
+    },
+    {
+      "timestamp": "2026-01-28T10:56:12.414246",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 423,
+      "price": 334.33375,
+      "cost": 141423.17625
+    },
+    {
+      "timestamp": "2026-01-28T10:56:12.575170",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 111,
+      "price": 875.1624499999999,
+      "cost": 97143.03194999999
+    },
+    {
+      "timestamp": "2026-01-28T12:17:28.354075",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 541.0,
+      "price": 278.901,
+      "proceeds": 150885.441
+    },
+    {
+      "timestamp": "2026-01-28T12:58:00.877568",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 423.0,
+      "price": 334.052775,
+      "proceeds": 141304.323825
+    },
+    {
+      "timestamp": "2026-01-28T13:18:17.417810",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 533,
+      "price": 281.692475,
+      "cost": 150142.089175
+    },
+    {
+      "timestamp": "2026-01-28T13:18:18.082777",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 449,
+      "price": 334.86507499999993,
+      "cost": 150354.41867499996
+    },
+    {
+      "timestamp": "2026-01-29T09:37:54.834949",
+      "symbol": "HUBC",
+      "side": "SELL",
+      "qty": 628.0,
+      "price": 235.200525,
+      "proceeds": 147705.9297
+    },
+    {
+      "timestamp": "2026-01-29T09:37:55.206471",
+      "symbol": "FFC",
+      "side": "SELL",
+      "qty": 175.0,
+      "price": 670.5195000000001,
+      "proceeds": 117340.91250000002
+    },
+    {
+      "timestamp": "2026-01-29T09:38:09.463246",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 533.0,
+      "price": 283.19025,
+      "proceeds": 150940.40325
+    },
+    {
+      "timestamp": "2026-01-29T09:58:14.932234",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 449.0,
+      "price": 329.175,
+      "proceeds": 147799.575
+    },
+    {
+      "timestamp": "2026-01-29T10:39:05.740020",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 111.0,
+      "price": 870.627975,
+      "proceeds": 96639.705225
+    },
+    {
+      "timestamp": "2026-01-30T09:59:39.985835",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 70,
+      "price": 2118.2825,
+      "cost": 148279.775
+    },
+    {
+      "timestamp": "2026-01-30T09:59:40.183722",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 546,
+      "price": 275.18625,
+      "cost": 150251.69249999998
+    },
+    {
+      "timestamp": "2026-01-30T09:59:40.376303",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 175,
+      "price": 858.7314749999999,
+      "cost": 150278.008125
+    },
+    {
+      "timestamp": "2026-02-02T09:46:58.807016",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 35.0,
+      "price": 2259.3375,
+      "proceeds": 79076.8125
+    },
+    {
+      "timestamp": "2026-02-02T09:46:58.921101",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 546.0,
+      "price": 275.25015,
+      "proceeds": 150286.58190000002
+    },
+    {
+      "timestamp": "2026-02-02T09:46:59.119112",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 35.0,
+      "price": 2259.3375,
+      "proceeds": 79076.8125
+    },
+    {
+      "timestamp": "2026-02-03T09:37:15.638866",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 63,
+      "price": 2370.9125,
+      "cost": 149367.4875
+    },
+    {
+      "timestamp": "2026-02-03T09:37:15.849584",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 2885,
+      "price": 38.14512499999999,
+      "cost": 110048.68562499998
+    },
+    {
+      "timestamp": "2026-02-03T09:37:16.060932",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 340,
+      "price": 281.812775,
+      "cost": 95816.3435
+    },
+    {
+      "timestamp": "2026-02-03T09:37:16.259541",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 85,
+      "price": 931.1119749999999,
+      "cost": 79144.51787499999
+    },
+    {
+      "timestamp": "2026-02-03T09:37:16.466355",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 203,
+      "price": 329.32124999999996,
+      "cost": 66852.21375
+    },
+    {
+      "timestamp": "2026-02-03T09:57:48.883951",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 175.0,
+      "price": 881.8997250000001,
+      "proceeds": 154332.45187500003
+    },
+    {
+      "timestamp": "2026-02-04T09:31:22.944919",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 63.0,
+      "price": 2296.2948750000005,
+      "proceeds": 144666.57712500004
+    },
+    {
+      "timestamp": "2026-02-04T09:31:23.567339",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 340.0,
+      "price": 276.56685,
+      "proceeds": 94032.72899999999
+    },
+    {
+      "timestamp": "2026-02-04T09:31:30.510307",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 85.0,
+      "price": 951.8244750000001,
+      "proceeds": 80905.080375
+    },
+    {
+      "timestamp": "2026-02-04T09:31:30.697861",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 155,
+      "price": 882.430575,
+      "cost": 136776.739125
+    },
+    {
+      "timestamp": "2026-02-04T09:31:30.865481",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 39,
+      "price": 2307.805125,
+      "cost": 90004.39987499999
+    },
+    {
+      "timestamp": "2026-02-04T09:31:31.031118",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 302,
+      "price": 277.95315,
+      "cost": 83941.8513
+    },
+    {
+      "timestamp": "2026-02-04T09:31:31.192041",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 142,
+      "price": 499.13472499999995,
+      "cost": 70877.13094999999
+    },
+    {
+      "timestamp": "2026-02-04T09:31:31.352809",
+      "symbol": "SYS",
+      "side": "BUY",
+      "qty": 376,
+      "price": 162.94635,
+      "cost": 61267.8276
+    },
+    {
+      "timestamp": "2026-02-04T09:31:31.513849",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 585,
+      "price": 90.154825,
+      "cost": 52740.572625
+    },
+    {
+      "timestamp": "2026-02-04T09:52:00.374652",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 39.0,
+      "price": 2321.1825000000003,
+      "proceeds": 90526.11750000001
+    },
+    {
+      "timestamp": "2026-02-04T09:52:00.411932",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2332.8174999999997,
+      "cost": 4665.634999999999
+    },
+    {
+      "timestamp": "2026-02-04T10:12:25.826868",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 142.0,
+      "price": 508.734975,
+      "proceeds": 72240.36645
+    },
+    {
+      "timestamp": "2026-02-04T10:12:25.853617",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 9,
+      "price": 511.28502499999996,
+      "cost": 4601.565224999999
+    },
+    {
+      "timestamp": "2026-02-04T10:32:50.886251",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 9.0,
+      "price": 515.00925,
+      "proceeds": 4635.08325
+    },
+    {
+      "timestamp": "2026-02-04T10:32:50.923528",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 155.0,
+      "price": 882.498225,
+      "proceeds": 136787.224875
+    },
+    {
+      "timestamp": "2026-02-04T11:54:10.333956",
+      "symbol": "PRL",
+      "side": "SELL",
+      "qty": 2885.0,
+      "price": 37.934925,
+      "proceeds": 109442.258625
+    },
+    {
+      "timestamp": "2026-02-04T11:54:10.643291",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 203.0,
+      "price": 327.67875000000004,
+      "proceeds": 66518.78625
+    },
+    {
+      "timestamp": "2026-02-04T11:54:20.177532",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 156,
+      "price": 961.3974999999999,
+      "cost": 149978.00999999998
+    },
+    {
+      "timestamp": "2026-02-04T11:54:20.348239",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 113,
+      "price": 879.1925,
+      "cost": 99348.7525
+    },
+    {
+      "timestamp": "2026-02-04T11:54:20.512909",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 174,
+      "price": 514.7336250000001,
+      "cost": 89563.65075000002
+    },
+    {
+      "timestamp": "2026-02-04T11:54:20.674691",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 1930,
+      "price": 38.125075,
+      "cost": 73581.39475
+    },
+    {
+      "timestamp": "2026-02-04T11:54:20.834825",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 188,
+      "price": 329.32124999999996,
+      "cost": 61912.39499999999
+    },
+    {
+      "timestamp": "2026-02-04T12:14:48.700782",
+      "symbol": "CPHL",
+      "side": "SELL",
+      "qty": 585.0,
+      "price": 89.9745,
+      "proceeds": 52635.082500000004
+    },
+    {
+      "timestamp": "2026-02-04T13:29:23.443686",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 156.0,
+      "price": 957.6,
+      "proceeds": 149385.6
+    },
+    {
+      "timestamp": "2026-02-04T14:10:07.033445",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2273.3025000000002,
+      "proceeds": 4546.6050000000005
+    },
+    {
+      "timestamp": "2026-02-04T14:30:29.962816",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 66,
+      "price": 2263.6349749999995,
+      "cost": 149399.90834999995
+    },
+    {
+      "timestamp": "2026-02-04T14:50:53.032505",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 113.0,
+      "price": 879.2962500000001,
+      "proceeds": 99360.47625
+    },
+    {
+      "timestamp": "2026-02-04T15:11:16.502888",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 66.0,
+      "price": 2267.3274750000005,
+      "proceeds": 149643.61335000003
+    },
+    {
+      "timestamp": "2026-02-04T15:31:42.899264",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 65,
+      "price": 2282.4819749999997,
+      "cost": 148361.32837499998
+    },
+    {
+      "timestamp": "2026-02-06T10:48:11.171695",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 302.0,
+      "price": 264.83625,
+      "proceeds": 79980.5475
+    },
+    {
+      "timestamp": "2026-02-06T10:48:11.481777",
+      "symbol": "SYS",
+      "side": "SELL",
+      "qty": 376.0,
+      "price": 158.10375000000002,
+      "proceeds": 59447.01000000001
+    },
+    {
+      "timestamp": "2026-02-06T10:48:11.795954",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 174.0,
+      "price": 509.22375000000005,
+      "proceeds": 88604.93250000001
+    },
+    {
+      "timestamp": "2026-02-06T10:48:12.127629",
+      "symbol": "PRL",
+      "side": "SELL",
+      "qty": 1930.0,
+      "price": 37.60575000000001,
+      "proceeds": 72579.09750000002
+    },
+    {
+      "timestamp": "2026-02-06T10:48:12.439378",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 188.0,
+      "price": 323.68875,
+      "proceeds": 60853.48500000001
+    },
+    {
+      "timestamp": "2026-02-06T10:48:12.752206",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 65.0,
+      "price": 2257.2427500000003,
+      "proceeds": 146720.77875000003
+    },
+    {
+      "timestamp": "2026-02-06T10:48:19.458006",
+      "symbol": "MTL",
+      "side": "BUY",
+      "qty": 257,
+      "price": 583.4549999999999,
+      "cost": 149947.93499999997
+    },
+    {
+      "timestamp": "2026-02-06T10:48:19.621437",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 60,
+      "price": 2268.55725,
+      "cost": 136113.435
+    },
+    {
+      "timestamp": "2026-02-06T10:48:19.783512",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 118,
+      "price": 959.3924999999999,
+      "cost": 113208.31499999999
+    },
+    {
+      "timestamp": "2026-02-06T10:48:19.946114",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 185,
+      "price": 511.77624999999995,
+      "cost": 94678.60625
+    },
+    {
+      "timestamp": "2026-02-06T10:48:20.211689",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 290,
+      "price": 275.3667,
+      "cost": 79856.343
+    },
+    {
+      "timestamp": "2026-02-06T11:08:41.719583",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 290.0,
+      "price": 277.36485,
+      "proceeds": 80435.80649999999
+    },
+    {
+      "timestamp": "2026-02-06T11:29:04.396669",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 60.0,
+      "price": 2280.2850000000003,
+      "proceeds": 136817.1
+    },
+    {
+      "timestamp": "2026-02-06T11:29:04.428157",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2291.7149999999997,
+      "cost": 4583.429999999999
+    },
+    {
+      "timestamp": "2026-02-06T11:49:31.286495",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 541,
+      "price": 277.6925,
+      "cost": 150231.6425
+    },
+    {
+      "timestamp": "2026-02-06T12:09:55.765195",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 118.0,
+      "price": 960.09375,
+      "proceeds": 113291.0625
+    },
+    {
+      "timestamp": "2026-02-06T15:13:17.787674",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2313.2025000000003,
+      "proceeds": 4626.405000000001
+    },
+    {
+      "timestamp": "2026-02-06T15:13:17.866110",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2324.7974999999997,
+      "cost": 4649.594999999999
+    },
+    {
+      "timestamp": "2026-02-06T15:33:40.213782",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 185.0,
+      "price": 499.72755000000006,
+      "proceeds": 92449.59675000001
+    },
+    {
+      "timestamp": "2026-02-06T15:54:04.336293",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 5,
+      "price": 960.2746999999999,
+      "cost": 4801.3735
+    },
+    {
+      "timestamp": "2026-02-06T16:14:23.583131",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 299,
+      "price": 502.05199999999996,
+      "cost": 150113.54799999998
+    },
+    {
+      "timestamp": "2026-02-06T16:34:44.277083",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 299.0,
+      "price": 503.63775,
+      "proceeds": 150587.68725
+    },
+    {
+      "timestamp": "2026-02-06T16:34:44.306834",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 9,
+      "price": 506.16225,
+      "cost": 4555.46025
+    },
+    {
+      "timestamp": "2026-02-09T09:53:28.151712",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2359.6361250000004,
+      "proceeds": 4719.272250000001
+    },
+    {
+      "timestamp": "2026-02-09T09:53:28.615934",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 1085,
+      "price": 89.28265,
+      "cost": 96871.67525
+    },
+    {
+      "timestamp": "2026-02-09T09:53:29.513687",
+      "symbol": "SYS",
+      "side": "BUY",
+      "qty": 438,
+      "price": 158.08422499999998,
+      "cost": 69240.89054999998
+    },
+    {
+      "timestamp": "2026-02-09T09:53:29.678226",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 74,
+      "price": 853.9295,
+      "cost": 63190.782999999996
+    },
+    {
+      "timestamp": "2026-02-09T09:53:29.934538",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 171,
+      "price": 320.810025,
+      "cost": 54858.514275
+    },
+    {
+      "timestamp": "2026-02-09T09:53:30.541909",
+      "symbol": "PSO",
+      "side": "BUY",
+      "qty": 101,
+      "price": 476.1875,
+      "cost": 48094.9375
+    },
+    {
+      "timestamp": "2026-02-09T09:53:30.708228",
+      "symbol": "SSGC",
+      "side": "BUY",
+      "qty": 1254,
+      "price": 33.884499999999996,
+      "cost": 42491.16299999999
+    },
+    {
+      "timestamp": "2026-02-09T09:53:31.136075",
+      "symbol": "DGKC",
+      "side": "BUY",
+      "qty": 165,
+      "price": 224.991075,
+      "cost": 37123.527375
+    },
+    {
+      "timestamp": "2026-02-09T09:53:31.148630",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2371.463875,
+      "cost": 4742.92775
+    },
+    {
+      "timestamp": "2026-02-09T09:53:31.727301",
+      "symbol": "GAL",
+      "side": "BUY",
+      "qty": 9,
+      "price": 525.299975,
+      "cost": 4727.699775
+    },
+    {
+      "timestamp": "2026-02-09T10:13:41.347537",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 9.0,
+      "price": 491.75752500000004,
+      "proceeds": 4425.817725000001
+    },
+    {
+      "timestamp": "2026-02-09T10:13:41.669331",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2370.109875,
+      "proceeds": 4740.21975
+    },
+    {
+      "timestamp": "2026-02-09T10:13:41.695579",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2381.9901250000003,
+      "cost": 4763.9802500000005
+    },
+    {
+      "timestamp": "2026-02-09T10:34:05.701124",
+      "symbol": "GAL",
+      "side": "SELL",
+      "qty": 9.0,
+      "price": 523.6775250000001,
+      "proceeds": 4713.0977250000005
+    },
+    {
+      "timestamp": "2026-02-09T10:34:05.734336",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 19,
+      "price": 260.14875,
+      "cost": 4942.82625
+    },
+    {
+      "timestamp": "2026-02-09T10:34:05.738841",
+      "symbol": "CNERGY",
+      "side": "BUY",
+      "qty": 653,
+      "price": 7.669125,
+      "cost": 5007.938625
+    },
+    {
+      "timestamp": "2026-02-09T10:54:25.526298",
+      "symbol": "GLAXO",
+      "side": "BUY",
+      "qty": 11,
+      "price": 420.05752499999994,
+      "cost": 4620.632774999999
+    },
+    {
+      "timestamp": "2026-02-09T11:14:47.021016",
+      "symbol": "MTL",
+      "side": "SELL",
+      "qty": 257.0,
+      "price": 570.969,
+      "proceeds": 146739.03300000002
+    },
+    {
+      "timestamp": "2026-02-09T11:14:47.404207",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 10,
+      "price": 496.23749999999995,
+      "cost": 4962.375
+    },
+    {
+      "timestamp": "2026-02-09T11:35:08.753256",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 74.0,
+      "price": 823.925025,
+      "proceeds": 60970.45185
+    },
+    {
+      "timestamp": "2026-02-09T11:35:08.798714",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 171.0,
+      "price": 309.474375,
+      "proceeds": 52920.118125
+    },
+    {
+      "timestamp": "2026-02-09T11:35:08.839805",
+      "symbol": "PSO",
+      "side": "SELL",
+      "qty": 101.0,
+      "price": 463.33875,
+      "proceeds": 46797.21375
+    },
+    {
+      "timestamp": "2026-02-09T11:35:08.959856",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 19.0,
+      "price": 250.881225,
+      "proceeds": 4766.743275
+    },
+    {
+      "timestamp": "2026-02-09T11:55:26.063783",
+      "symbol": "SEARL",
+      "side": "BUY",
+      "qty": 41,
+      "price": 120.19975,
+      "cost": 4928.18975
+    },
+    {
+      "timestamp": "2026-02-09T12:15:40.661553",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 5.0,
+      "price": 972.5625,
+      "proceeds": 4862.8125
+    },
+    {
+      "timestamp": "2026-02-09T12:15:40.909565",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 5,
+      "price": 977.4375,
+      "cost": 4887.1875
+    },
+    {
+      "timestamp": "2026-02-09T12:15:40.913473",
+      "symbol": "AIRLINK",
+      "side": "BUY",
+      "qty": 26,
+      "price": 185.81337499999998,
+      "cost": 4831.147749999999
+    },
+    {
+      "timestamp": "2026-02-09T12:36:01.894654",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2426.09955,
+      "proceeds": 4852.1991
+    },
+    {
+      "timestamp": "2026-02-09T12:36:02.097179",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2438.2604499999998,
+      "cost": 4876.5208999999995
+    },
+    {
+      "timestamp": "2026-02-09T12:56:23.408598",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 10.0,
+      "price": 482.999475,
+      "proceeds": 4829.99475
+    },
+    {
+      "timestamp": "2026-02-09T12:56:23.450328",
+      "symbol": "SEARL",
+      "side": "SELL",
+      "qty": 41.0,
+      "price": 121.8546,
+      "proceeds": 4996.0386
+    },
+    {
+      "timestamp": "2026-02-09T12:56:23.572460",
+      "symbol": "SEARL",
+      "side": "BUY",
+      "qty": 40,
+      "price": 122.46539999999999,
+      "cost": 4898.616
+    },
+    {
+      "timestamp": "2026-02-09T13:16:36.301993",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2466.0195,
+      "proceeds": 4932.039
+    },
+    {
+      "timestamp": "2026-02-09T13:16:36.378965",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2478.3804999999998,
+      "cost": 4956.7609999999995
+    },
+    {
+      "timestamp": "2026-02-09T13:37:02.014218",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 10,
+      "price": 488.2175,
+      "cost": 4882.174999999999
+    },
+    {
+      "timestamp": "2026-02-09T13:58:40.402411",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 541.0,
+      "price": 268.12800000000004,
+      "proceeds": 145057.24800000002
+    },
+    {
+      "timestamp": "2026-02-09T13:58:40.474870",
+      "symbol": "SYS",
+      "side": "SELL",
+      "qty": 438.0,
+      "price": 152.6175,
+      "proceeds": 66846.465
+    },
+    {
+      "timestamp": "2026-02-09T13:58:41.702065",
+      "symbol": "PSO",
+      "side": "BUY",
+      "qty": 10,
+      "price": 465.17002499999995,
+      "cost": 4651.70025
+    },
+    {
+      "timestamp": "2026-02-09T13:58:41.977086",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 8,
+      "price": 573.319725,
+      "cost": 4586.5578
+    },
+    {
+      "timestamp": "2026-02-09T14:18:51.095053",
+      "symbol": "DGKC",
+      "side": "SELL",
+      "qty": 165.0,
+      "price": 218.31285000000003,
+      "proceeds": 36021.62025000001
+    },
+    {
+      "timestamp": "2026-02-09T14:18:51.510856",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 366,
+      "price": 269.17125,
+      "cost": 98516.67749999999
+    },
+    {
+      "timestamp": "2026-02-09T14:18:51.675787",
+      "symbol": "HUBC",
+      "side": "BUY",
+      "qty": 329,
+      "price": 223.90837499999998,
+      "cost": 73665.855375
+    },
+    {
+      "timestamp": "2026-02-09T14:18:51.840667",
+      "symbol": "SYS",
+      "side": "BUY",
+      "qty": 440,
+      "price": 153.873725,
+      "cost": 67704.439
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.006135",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 73,
+      "price": 822.05,
+      "cost": 60009.649999999994
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.173859",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 173,
+      "price": 308.77,
+      "cost": 53417.21
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.344412",
+      "symbol": "FFL",
+      "side": "BUY",
+      "qty": 2276,
+      "price": 20.902125,
+      "cost": 47573.236500000006
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.513528",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 1168,
+      "price": 36.260425,
+      "cost": 42352.1764
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.677568",
+      "symbol": "PPL",
+      "side": "BUY",
+      "qty": 150,
+      "price": 250.374375,
+      "cost": 37556.15625
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.687233",
+      "symbol": "PAEL",
+      "side": "BUY",
+      "qty": 88,
+      "price": 56.530975,
+      "cost": 4974.7258
+    },
+    {
+      "timestamp": "2026-02-09T14:39:33.640205",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 366.0,
+      "price": 270.12300000000005,
+      "proceeds": 98865.01800000001
+    },
+    {
+      "timestamp": "2026-02-09T14:39:33.683436",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 11,
+      "price": 427.816875,
+      "cost": 4705.985624999999
+    },
+    {
+      "timestamp": "2026-02-09T14:39:34.290134",
+      "symbol": "DGKC",
+      "side": "BUY",
+      "qty": 22,
+      "price": 221.44222499999998,
+      "cost": 4871.72895
+    },
+    {
+      "timestamp": "2026-02-09T15:20:23.359585",
+      "symbol": "SNGP",
+      "side": "BUY",
+      "qty": 44,
+      "price": 112.61082499999999,
+      "cost": 4954.8763
+    },
+    {
+      "timestamp": "2026-02-10T09:35:04.953172",
+      "symbol": "GLAXO",
+      "side": "SELL",
+      "qty": 11.0,
+      "price": 423.9375,
+      "proceeds": 4663.3125
+    },
+    {
+      "timestamp": "2026-02-10T09:35:05.003772",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 5.0,
+      "price": 987.5250000000001,
+      "proceeds": 4937.625
+    },
+    {
+      "timestamp": "2026-02-10T09:35:05.191661",
+      "symbol": "FFC",
+      "side": "SELL",
+      "qty": 8.0,
+      "price": 578.5500000000001,
+      "proceeds": 4628.400000000001
+    },
+    {
+      "timestamp": "2026-02-10T09:35:05.457958",
+      "symbol": "NRL",
+      "side": "SELL",
+      "qty": 11.0,
+      "price": 430.62075,
+      "proceeds": 4736.82825
+    },
+    {
+      "timestamp": "2026-02-10T09:35:05.573463",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 73.0,
+      "price": 848.0346000000001,
+      "proceeds": 61906.5258
+    },
+    {
+      "timestamp": "2026-02-10T09:35:05.621301",
+      "symbol": "SYS",
+      "side": "SELL",
+      "qty": 440.0,
+      "price": 156.0489,
+      "proceeds": 68661.516
+    },
+    {
+      "timestamp": "2026-02-10T09:35:06.542078",
+      "symbol": "SYS",
+      "side": "BUY",
+      "qty": 31,
+      "price": 156.8311,
+      "cost": 4861.764099999999
+    },
+    {
+      "timestamp": "2026-02-10T09:35:07.112754",
+      "symbol": "GLAXO",
+      "side": "BUY",
+      "qty": 11,
+      "price": 426.0625,
+      "cost": 4686.6875
+    },
+    {
+      "timestamp": "2026-02-10T09:55:33.809225",
+      "symbol": "CNERGY",
+      "side": "SELL",
+      "qty": 653.0,
+      "price": 7.7505749999999995,
+      "proceeds": 5061.125475
+    },
+    {
+      "timestamp": "2026-02-10T09:55:34.195273",
+      "symbol": "HUBC",
+      "side": "SELL",
+      "qty": 329.0,
+      "price": 225.83400000000003,
+      "proceeds": 74299.38600000001
+    },
+    {
+      "timestamp": "2026-02-10T09:55:34.896417",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 5,
+      "price": 857.127475,
+      "cost": 4285.637375
+    },
+    {
+      "timestamp": "2026-02-10T10:16:04.881297",
+      "symbol": "PRL",
+      "side": "SELL",
+      "qty": 1168.0,
+      "price": 36.658125000000005,
+      "proceeds": 42816.69000000001
+    },
+    {
+      "timestamp": "2026-02-10T10:16:05.410560",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 136,
+      "price": 36.841874999999995,
+      "cost": 5010.494999999999
+    },
+    {
+      "timestamp": "2026-02-10T10:36:33.805002",
+      "symbol": "GAL",
+      "side": "BUY",
+      "qty": 9,
+      "price": 524.28745,
+      "cost": 4718.58705
+    },
+    {
+      "timestamp": "2026-02-10T11:17:43.828196",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 18,
+      "price": 275.18625,
+      "cost": 4953.352499999999
+    },
+    {
+      "timestamp": "2026-02-10T12:41:40.722814",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2415.9051,
+      "proceeds": 4831.8102
+    },
+    {
+      "timestamp": "2026-02-10T12:41:41.910615",
+      "symbol": "DGKC",
+      "side": "SELL",
+      "qty": 22.0,
+      "price": 216.4575,
+      "proceeds": 4762.0650000000005
+    },
+    {
+      "timestamp": "2026-02-10T12:41:43.469386",
+      "symbol": "LUCK",
+      "side": "BUY",
+      "qty": 10,
+      "price": 460.04724999999996,
+      "cost": 4600.4725
+    },
+    {
+      "timestamp": "2026-02-10T13:02:18.970937",
+      "symbol": "GAL",
+      "side": "SELL",
+      "qty": 9.0,
+      "price": 516.2062500000001,
+      "proceeds": 4645.856250000001
+    },
+    {
+      "timestamp": "2026-02-10T13:02:20.135978",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 11,
+      "price": 435.57622499999997,
+      "cost": 4791.338475
+    },
+    {
+      "timestamp": "2026-02-10T13:22:57.119290",
+      "symbol": "DGKC",
+      "side": "BUY",
+      "qty": 22,
+      "price": 218.99612499999998,
+      "cost": 4817.91475
+    },
+    {
+      "timestamp": "2026-02-10T13:22:57.139236",
+      "symbol": "MTL",
+      "side": "BUY",
+      "qty": 8,
+      "price": 572.4275,
+      "cost": 4579.42
+    },
+    {
+      "timestamp": "2026-02-10T13:43:34.392560",
+      "symbol": "SEARL",
+      "side": "SELL",
+      "qty": 40.0,
+      "price": 119.20125,
+      "proceeds": 4768.05
+    },
+    {
+      "timestamp": "2026-02-10T14:04:11.910227",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 18.0,
+      "price": 278.3025,
+      "proceeds": 5009.445
+    },
+    {
+      "timestamp": "2026-02-10T14:04:13.265433",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 4,
+      "price": 1008.515,
+      "cost": 4034.06
+    },
+    {
+      "timestamp": "2026-02-10T14:04:13.282873",
+      "symbol": "SEARL",
+      "side": "BUY",
+      "qty": 41,
+      "price": 120.701,
+      "cost": 4948.741
+    },
+    {
+      "timestamp": "2026-02-10T14:38:13.262449",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2402.9925,
+      "cost": 4805.985
+    },
+    {
+      "timestamp": "2026-02-10T15:09:04.195425",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 4.0,
+      "price": 1016.4325500000001,
+      "proceeds": 4065.7302000000004
+    },
+    {
+      "timestamp": "2026-02-10T15:09:05.449311",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 17,
+      "price": 287.21625,
+      "cost": 4882.67625
+    },
+    {
+      "timestamp": "2026-02-10T15:29:48.159681",
+      "symbol": "FFL",
+      "side": "SELL",
+      "qty": 2276.0,
+      "price": 20.428800000000003,
+      "proceeds": 46495.948800000006
+    },
+    {
+      "timestamp": "2026-02-10T15:29:49.081592",
+      "symbol": "LUCK",
+      "side": "SELL",
+      "qty": 10.0,
+      "price": 466.83000000000004,
+      "proceeds": 4668.3
+    },
+    {
+      "timestamp": "2026-02-11T09:35:16.857781",
+      "symbol": "CPHL",
+      "side": "SELL",
+      "qty": 1085.0,
+      "price": 87.78,
+      "proceeds": 95241.3
+    },
+    {
+      "timestamp": "2026-02-11T09:35:17.453594",
+      "symbol": "SSGC",
+      "side": "SELL",
+      "qty": 1254.0,
+      "price": 33.306525,
+      "proceeds": 41766.38235
+    },
+    {
+      "timestamp": "2026-02-11T09:35:18.062248",
+      "symbol": "AIRLINK",
+      "side": "SELL",
+      "qty": 26.0,
+      "price": 181.84425000000002,
+      "proceeds": 4727.950500000001
+    },
+    {
+      "timestamp": "2026-02-11T09:35:19.636079",
+      "symbol": "PAEL",
+      "side": "SELL",
+      "qty": 88.0,
+      "price": 55.461000000000006,
+      "proceeds": 4880.568
+    },
+    {
+      "timestamp": "2026-02-11T09:35:20.045358",
+      "symbol": "SNGP",
+      "side": "SELL",
+      "qty": 44.0,
+      "price": 112.11900000000001,
+      "proceeds": 4933.236000000001
+    },
+    {
+      "timestamp": "2026-02-11T09:35:20.640688",
+      "symbol": "SYS",
+      "side": "SELL",
+      "qty": 31.0,
+      "price": 154.642425,
+      "proceeds": 4793.915175
+    },
+    {
+      "timestamp": "2026-02-11T09:35:21.243295",
+      "symbol": "GLAXO",
+      "side": "SELL",
+      "qty": 11.0,
+      "price": 420.93502500000005,
+      "proceeds": 4630.285275
+    },
+    {
+      "timestamp": "2026-02-11T09:35:21.875290",
+      "symbol": "PRL",
+      "side": "SELL",
+      "qty": 136.0,
+      "price": 36.608250000000005,
+      "proceeds": 4978.722000000001
+    },
+    {
+      "timestamp": "2026-02-11T09:35:23.214469",
+      "symbol": "SEARL",
+      "side": "SELL",
+      "qty": 41.0,
+      "price": 120.09900000000002,
+      "proceeds": 4924.059000000001
+    },
+    {
+      "timestamp": "2026-02-11T09:35:23.543370",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2388.0150000000003,
+      "proceeds": 4776.030000000001
+    },
+    {
+      "timestamp": "2026-02-11T09:35:23.967716",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 17.0,
+      "price": 283.14037500000006,
+      "proceeds": 4813.386375000001
+    },
+    {
+      "timestamp": "2026-02-11T09:35:34.822437",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 299,
+      "price": 284.559625,
+      "cost": 85083.32787499999
+    },
+    {
+      "timestamp": "2026-02-11T09:35:35.090186",
+      "symbol": "CNERGY",
+      "side": "BUY",
+      "qty": 5000,
+      "price": 8.36085,
+      "cost": 41804.24999999999
+    },
+    {
+      "timestamp": "2026-02-11T09:35:35.704372",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 67,
+      "price": 1017.5374999999999,
+      "cost": 68175.0125
+    },
+    {
+      "timestamp": "2026-02-11T09:35:35.871700",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 24,
+      "price": 2399.9849999999997,
+      "cost": 57599.63999999999
+    },
+    {
+      "timestamp": "2026-02-11T09:35:36.294118",
+      "symbol": "GAL",
+      "side": "BUY",
+      "qty": 102,
+      "price": 530.432775,
+      "cost": 54104.14305
+    },
+    {
+      "timestamp": "2026-02-11T09:35:36.878498",
+      "symbol": "LUCK",
+      "side": "BUY",
+      "qty": 104,
+      "price": 471.17499999999995,
+      "cost": 49002.2
+    },
+    {
+      "timestamp": "2026-02-11T09:35:37.040297",
+      "symbol": "SYS",
+      "side": "BUY",
+      "qty": 287,
+      "price": 155.417575,
+      "cost": 44604.844025
+    },
+    {
+      "timestamp": "2026-02-11T09:35:37.204034",
+      "symbol": "AIRLINK",
+      "side": "BUY",
+      "qty": 222,
+      "price": 182.75575,
+      "cost": 40571.7765
+    },
+    {
+      "timestamp": "2026-02-11T09:35:37.374436",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 419,
+      "price": 88.22,
+      "cost": 36964.18
+    },
+    {
+      "timestamp": "2026-02-11T09:35:37.629202",
+      "symbol": "FCCL",
+      "side": "BUY",
+      "qty": 600,
+      "price": 55.989625,
+      "cost": 33593.775
+    },
+    {
+      "timestamp": "2026-02-11T09:56:02.253444",
+      "symbol": "MTL",
+      "side": "SELL",
+      "qty": 8.0,
+      "price": 576.65475,
+      "proceeds": 4613.238
+    },
+    {
+      "timestamp": "2026-02-11T09:56:02.767113",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 1562,
+      "price": 36.721575,
+      "cost": 57359.100150000006
+    },
+    {
+      "timestamp": "2026-02-11T09:56:02.930539",
+      "symbol": "HUBC",
+      "side": "BUY",
+      "qty": 168,
+      "price": 226.32439999999997,
+      "cost": 38022.49919999999
+    },
+    {
+      "timestamp": "2026-02-11T09:56:03.094218",
+      "symbol": "SEARL",
+      "side": "BUY",
+      "qty": 289,
+      "price": 121.3025,
+      "cost": 35056.4225
+    },
+    {
+      "timestamp": "2026-02-11T09:56:03.355421",
+      "symbol": "EFERT",
+      "side": "BUY",
+      "qty": 127,
+      "price": 233.48225,
+      "cost": 29652.24575
+    },
+    {
+      "timestamp": "2026-02-11T09:56:03.964097",
+      "symbol": "SSGC",
+      "side": "BUY",
+      "qty": 768,
+      "price": 33.42335,
+      "cost": 25669.1328
+    },
+    {
+      "timestamp": "2026-02-11T09:56:04.556296",
+      "symbol": "SNGP",
+      "side": "BUY",
+      "qty": 196,
+      "price": 112.470475,
+      "cost": 22044.213099999997
+    },
+    {
+      "timestamp": "2026-02-11T10:16:32.976769",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 5.0,
+      "price": 873.321225,
+      "proceeds": 4366.606125
+    },
+    {
+      "timestamp": "2026-02-11T10:16:33.027515",
+      "symbol": "NRL",
+      "side": "SELL",
+      "qty": 11.0,
+      "price": 439.89750000000004,
+      "proceeds": 4838.8725
+    },
+    {
+      "timestamp": "2026-02-11T10:16:33.224989",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 24.0,
+      "price": 2306.2200000000003,
+      "proceeds": 55349.280000000006
+    },
+    {
+      "timestamp": "2026-02-11T10:16:33.638696",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 299.0,
+      "price": 292.76625,
+      "proceeds": 87537.10875
+    },
+    {
+      "timestamp": "2026-02-11T10:37:02.571875",
+      "symbol": "CNERGY",
+      "side": "SELL",
+      "qty": 5000.0,
+      "price": 8.55855,
+      "proceeds": 42792.75
+    },
+    {
+      "timestamp": "2026-02-11T10:37:02.783877",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 20,
+      "price": 295.7375,
+      "cost": 5914.75
+    },
+    {
+      "timestamp": "2026-02-11T10:37:02.945901",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2311.765,
+      "cost": 4623.53
+    },
+    {
+      "timestamp": "2026-02-11T10:37:03.107391",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 6,
+      "price": 875.132375,
+      "cost": 5250.79425
+    },
+    {
+      "timestamp": "2026-02-11T10:37:03.269303",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 13,
+      "price": 442.10249999999996,
+      "cost": 5747.3324999999995
+    },
+    {
+      "timestamp": "2026-02-11T10:37:03.431361",
+      "symbol": "PAEL",
+      "side": "BUY",
+      "qty": 107,
+      "price": 55.83925,
+      "cost": 5974.79975
+    },
+    {
+      "timestamp": "2026-02-11T10:57:31.588438",
+      "symbol": "DGKC",
+      "side": "SELL",
+      "qty": 22.0,
+      "price": 221.24550000000002,
+      "proceeds": 4867.401000000001
+    },
+    {
+      "timestamp": "2026-02-11T10:57:32.063863",
+      "symbol": "PRL",
+      "side": "SELL",
+      "qty": 1562.0,
+      "price": 37.107000000000006,
+      "proceeds": 57961.13400000001
+    },
+    {
+      "timestamp": "2026-02-11T10:57:32.278082",
+      "symbol": "CNERGY",
+      "side": "BUY",
+      "qty": 142,
+      "price": 8.461099999999998,
+      "cost": 1201.4761999999998
+    },
+    {
+      "timestamp": "2026-02-11T10:57:32.446774",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 2,
+      "price": 581.4700499999999,
+      "cost": 1162.9400999999998
+    },
+    {
+      "timestamp": "2026-02-11T11:17:50.574270",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 10.0,
+      "price": 485.28375,
+      "proceeds": 4852.8375
+    },
+    {
+      "timestamp": "2026-02-11T11:18:02.411594",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 2,
+      "price": 487.71625,
+      "cost": 975.4325
+    },
+    {
+      "timestamp": "2026-02-11T11:18:02.573029",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 32,
+      "price": 37.31305,
+      "cost": 1194.0176
+    },
+    {
+      "timestamp": "2026-02-11T11:18:02.735604",
+      "symbol": "DGKC",
+      "side": "BUY",
+      "qty": 5,
+      "price": 222.05374999999998,
+      "cost": 1110.26875
+    },
+    {
+      "timestamp": "2026-02-11T11:38:30.825589",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 67.0,
+      "price": 980.5425,
+      "proceeds": 65696.3475
+    },
+    {
+      "timestamp": "2026-02-11T11:38:31.520385",
+      "symbol": "MLCF",
+      "side": "BUY",
+      "qty": 10,
+      "price": 113.031875,
+      "cost": 1130.31875
+    },
+    {
+      "timestamp": "2026-02-11T11:59:03.004027",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 1,
+      "price": 988.9862999999999,
+      "cost": 988.9862999999999
+    },
+    {
+      "timestamp": "2026-02-11T16:49:03.730816",
+      "symbol": "CNERGY",
+      "side": "SELL",
+      "qty": 142.0,
+      "price": 8.1396,
+      "proceeds": 1155.8232
+    },
+    {
+      "timestamp": "2026-02-12T09:37:09.202918",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 173.0,
+      "price": 302.74125000000004,
+      "proceeds": 52374.23625000001
+    },
+    {
+      "timestamp": "2026-02-12T09:37:09.514620",
+      "symbol": "PPL",
+      "side": "SELL",
+      "qty": 150.0,
+      "price": 243.78900000000002,
+      "proceeds": 36568.350000000006
+    },
+    {
+      "timestamp": "2026-02-12T09:37:09.826335",
+      "symbol": "GAL",
+      "side": "SELL",
+      "qty": 102.0,
+      "price": 525.18375,
+      "proceeds": 53568.7425
+    },
+    {
+      "timestamp": "2026-02-12T09:37:10.138822",
+      "symbol": "LUCK",
+      "side": "SELL",
+      "qty": 104.0,
+      "price": 468.81502500000005,
+      "proceeds": 48756.7626
+    },
+    {
+      "timestamp": "2026-02-12T09:37:10.449364",
+      "symbol": "SYS",
+      "side": "SELL",
+      "qty": 287.0,
+      "price": 153.186075,
+      "proceeds": 43964.403524999994
+    },
+    {
+      "timestamp": "2026-02-12T09:37:12.402625",
+      "symbol": "EFERT",
+      "side": "SELL",
+      "qty": 127.0,
+      "price": 216.4575,
+      "proceeds": 27490.1025
+    },
+    {
+      "timestamp": "2026-02-12T09:37:12.718771",
+      "symbol": "SSGC",
+      "side": "SELL",
+      "qty": 768.0,
+      "price": 33.017250000000004,
+      "proceeds": 25357.248000000003
+    },
+    {
+      "timestamp": "2026-02-12T09:37:13.033351",
+      "symbol": "SNGP",
+      "side": "SELL",
+      "qty": 196.0,
+      "price": 111.62025000000001,
+      "proceeds": 21877.569000000003
+    },
+    {
+      "timestamp": "2026-02-12T09:37:13.347241",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 20.0,
+      "price": 292.76625,
+      "proceeds": 5855.325000000001
+    },
+    {
+      "timestamp": "2026-02-12T09:37:13.965261",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 6.0,
+      "price": 857.5308,
+      "proceeds": 5145.1848
+    },
+    {
+      "timestamp": "2026-02-12T09:37:14.276887",
+      "symbol": "NRL",
+      "side": "SELL",
+      "qty": 13.0,
+      "price": 434.91,
+      "proceeds": 5653.83
+    },
+    {
+      "timestamp": "2026-02-12T09:37:14.588730",
+      "symbol": "PAEL",
+      "side": "SELL",
+      "qty": 107.0,
+      "price": 54.64305,
+      "proceeds": 5846.80635
+    },
+    {
+      "timestamp": "2026-02-12T09:37:14.903478",
+      "symbol": "FFC",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 575.5575,
+      "proceeds": 1151.115
+    },
+    {
+      "timestamp": "2026-02-12T09:37:15.523311",
+      "symbol": "PRL",
+      "side": "SELL",
+      "qty": 32.0,
+      "price": 36.658125000000005,
+      "proceeds": 1173.0600000000002
+    },
+    {
+      "timestamp": "2026-02-12T09:37:15.970466",
+      "symbol": "DGKC",
+      "side": "SELL",
+      "qty": 5.0,
+      "price": 220.896375,
+      "proceeds": 1104.481875
+    },
+    {
+      "timestamp": "2026-02-12T09:37:16.594619",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 1.0,
+      "price": 977.041275,
+      "proceeds": 977.041275
+    },
+    {
+      "timestamp": "2026-02-12T09:37:27.104637",
+      "symbol": "CPHL",
+      "side": "SELL",
+      "qty": 419.0,
+      "price": 92.86725,
+      "proceeds": 38911.37775
+    },
+    {
+      "timestamp": "2026-02-12T09:37:27.388042",
+      "symbol": "GAL",
+      "side": "BUY",
+      "qty": 169,
+      "price": 528.3175,
+      "cost": 89285.6575
+    },
+    {
+      "timestamp": "2026-02-12T09:37:27.992990",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 237,
+      "price": 293.73249999999996,
+      "cost": 69614.6025
+    },
+    {
+      "timestamp": "2026-02-12T09:37:28.606549",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 65,
+      "price": 979.5227,
+      "cost": 63668.9755
+    },
+    {
+      "timestamp": "2026-02-12T09:37:29.210307",
+      "symbol": "LUCK",
+      "side": "BUY",
+      "qty": 122,
+      "price": 471.16497499999997,
+      "cost": 57482.12695
+    },
+    {
+      "timestamp": "2026-02-12T09:37:29.807226",
+      "symbol": "CNERGY",
+      "side": "BUY",
+      "qty": 5000,
+      "price": 8.16035,
+      "cost": 40801.75
+    },
+    {
+      "timestamp": "2026-02-12T09:37:30.390378",
+      "symbol": "MTL",
+      "side": "BUY",
+      "qty": 86,
+      "price": 569.42,
+      "cost": 48970.119999999995
+    },
+    {
+      "timestamp": "2026-02-12T09:37:30.994097",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 98,
+      "price": 436.58875,
+      "cost": 42785.6975
+    },
+    {
+      "timestamp": "2026-02-12T09:37:31.603769",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 1058,
+      "price": 36.861925,
+      "cost": 38999.91665
+    },
+    {
+      "timestamp": "2026-02-12T09:37:32.219021",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 40,
+      "price": 862.17005,
+      "cost": 34486.801999999996
+    },
+    {
+      "timestamp": "2026-02-12T09:57:50.709642",
+      "symbol": "AIRLINK",
+      "side": "SELL",
+      "qty": 222.0,
+      "price": 181.9839,
+      "proceeds": 40400.425800000005
+    },
+    {
+      "timestamp": "2026-02-12T09:58:00.867580",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2377.0524750000004,
+      "proceeds": 4754.104950000001
+    },
+    {
+      "timestamp": "2026-02-12T09:58:00.912513",
+      "symbol": "LUCK",
+      "side": "SELL",
+      "qty": 122.0,
+      "price": 478.809975,
+      "proceeds": 58414.81695
+    },
+    {
+      "timestamp": "2026-02-12T09:58:02.049889",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 2,
+      "price": 2388.967525,
+      "cost": 4777.93505
+    },
+    {
+      "timestamp": "2026-02-12T09:58:02.054136",
+      "symbol": "LUCK",
+      "side": "BUY",
+      "qty": 10,
+      "price": 481.210025,
+      "cost": 4812.1002499999995
+    },
+    {
+      "timestamp": "2026-02-12T10:18:21.282434",
+      "symbol": "SEARL",
+      "side": "SELL",
+      "qty": 289.0,
+      "price": 120.79725,
+      "proceeds": 34910.40525
+    },
+    {
+      "timestamp": "2026-02-12T10:18:29.811452",
+      "symbol": "HUBC",
+      "side": "SELL",
+      "qty": 168.0,
+      "price": 226.721775,
+      "proceeds": 38089.258200000004
+    },
+    {
+      "timestamp": "2026-02-12T10:39:37.393710",
+      "symbol": "GAL",
+      "side": "SELL",
+      "qty": 169.0,
+      "price": 526.670025,
+      "proceeds": 89007.23422500001
+    },
+    {
+      "timestamp": "2026-02-12T10:39:37.823697",
+      "symbol": "EFERT",
+      "side": "BUY",
+      "qty": 22,
+      "price": 219.24674999999996,
+      "cost": 4823.428499999999
+    },
+    {
+      "timestamp": "2026-02-12T10:59:57.057025",
+      "symbol": "PSO",
+      "side": "SELL",
+      "qty": 10.0,
+      "price": 464.53575,
+      "proceeds": 4645.3575
+    },
+    {
+      "timestamp": "2026-02-12T10:59:57.384226",
+      "symbol": "FCCL",
+      "side": "SELL",
+      "qty": 600.0,
+      "price": 55.6605,
+      "proceeds": 33396.3
+    },
+    {
+      "timestamp": "2026-02-12T11:00:06.916627",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 817,
+      "price": 91.97937499999999,
+      "cost": 75147.149375
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.077950",
+      "symbol": "HUBC",
+      "side": "BUY",
+      "qty": 290,
+      "price": 225.95347499999997,
+      "cost": 65526.50774999999
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.239573",
+      "symbol": "FCCL",
+      "side": "BUY",
+      "qty": 1030,
+      "price": 55.939499999999995,
+      "cost": 57617.685
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.400392",
+      "symbol": "DGKC",
+      "side": "BUY",
+      "qty": 229,
+      "price": 219.9485,
+      "cost": 50368.2065
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.561252",
+      "symbol": "SEARL",
+      "side": "BUY",
+      "qty": 365,
+      "price": 121.312525,
+      "cost": 44279.071625
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.723242",
+      "symbol": "PSO",
+      "side": "BUY",
+      "qty": 83,
+      "price": 466.86424999999997,
+      "cost": 38749.732749999996
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.884384",
+      "symbol": "SYS",
+      "side": "BUY",
+      "qty": 225,
+      "price": 151.07674999999998,
+      "cost": 33992.268749999996
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.894001",
+      "symbol": "GLAXO",
+      "side": "BUY",
+      "qty": 11,
+      "price": 420.51867500000003,
+      "cost": 4625.705425
+    },
+    {
+      "timestamp": "2026-02-12T11:20:26.546191",
+      "symbol": "MLCF",
+      "side": "SELL",
+      "qty": 10.0,
+      "price": 112.22872500000001,
+      "proceeds": 1122.28725
+    },
+    {
+      "timestamp": "2026-02-12T11:20:35.708732",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 2324.175,
+      "proceeds": 4648.35
+    },
+    {
+      "timestamp": "2026-02-12T11:20:35.752445",
+      "symbol": "LUCK",
+      "side": "SELL",
+      "qty": 10.0,
+      "price": 468.80505000000005,
+      "proceeds": 4688.0505
+    },
+    {
+      "timestamp": "2026-02-12T11:20:36.012922",
+      "symbol": "DGKC",
+      "side": "SELL",
+      "qty": 229.0,
+      "price": 219.39015,
+      "proceeds": 50240.34435
+    },
+    {
+      "timestamp": "2026-02-12T11:20:36.035814",
+      "symbol": "DGKC",
+      "side": "BUY",
+      "qty": 22,
+      "price": 220.48985,
+      "cost": 4850.776699999999
+    },
+    {
+      "timestamp": "2026-02-12T11:41:02.625819",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 237.0,
+      "price": 292.76625,
+      "proceeds": 69385.60125
+    },
+    {
+      "timestamp": "2026-02-12T11:41:02.660132",
+      "symbol": "SSGC",
+      "side": "BUY",
+      "qty": 150,
+      "price": 33.212825,
+      "cost": 4981.92375
+    },
+    {
+      "timestamp": "2026-02-12T11:41:02.664639",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 17,
+      "price": 294.23375,
+      "cost": 5001.97375
+    },
+    {
+      "timestamp": "2026-02-12T12:01:30.719103",
+      "symbol": "SYS",
+      "side": "SELL",
+      "qty": 225.0,
+      "price": 151.111275,
+      "proceeds": 34000.036875
+    },
+    {
+      "timestamp": "2026-02-12T12:01:30.744660",
+      "symbol": "GAL",
+      "side": "BUY",
+      "qty": 9,
+      "price": 530.82375,
+      "cost": 4777.41375
+    },
+    {
+      "timestamp": "2026-02-12T12:21:58.003302",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 17.0,
+      "price": 295.85850000000005,
+      "proceeds": 5029.594500000001
+    },
+    {
+      "timestamp": "2026-02-12T12:21:58.028876",
+      "symbol": "FFL",
+      "side": "BUY",
+      "qty": 247,
+      "price": 20.2505,
+      "cost": 5001.8735
+    },
+    {
+      "timestamp": "2026-02-12T12:42:25.026640",
+      "symbol": "EFERT",
+      "side": "SELL",
+      "qty": 22.0,
+      "price": 220.66695,
+      "proceeds": 4854.6729000000005
+    },
+    {
+      "timestamp": "2026-02-12T12:42:25.054668",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 16,
+      "price": 301.99309999999997,
+      "cost": 4831.8895999999995
+    },
+    {
+      "timestamp": "2026-02-12T13:02:51.207888",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 2.0,
+      "price": 487.927125,
+      "proceeds": 975.85425
+    },
+    {
+      "timestamp": "2026-02-12T13:02:51.236324",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 10,
+      "price": 490.37287499999996,
+      "cost": 4903.728749999999
+    },
+    {
+      "timestamp": "2026-02-12T13:02:51.240575",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 16,
+      "price": 297.04075,
+      "cost": 4752.652
+    },
+    {
+      "timestamp": "2026-02-12T13:23:18.213020",
+      "symbol": "FCCL",
+      "side": "SELL",
+      "qty": 1030.0,
+      "price": 54.36375,
+      "proceeds": 55994.662500000006
+    },
+    {
+      "timestamp": "2026-02-12T13:43:45.405461",
+      "symbol": "PRL",
+      "side": "SELL",
+      "qty": 1058.0,
+      "price": 35.90002500000001,
+      "proceeds": 37982.22645000001
+    },
+    {
+      "timestamp": "2026-02-12T13:43:45.746779",
+      "symbol": "FCCL",
+      "side": "BUY",
+      "qty": 91,
+      "price": 54.926975,
+      "cost": 4998.354725
+    },
+    {
+      "timestamp": "2026-02-12T14:04:13.644919",
+      "symbol": "CNERGY",
+      "side": "SELL",
+      "qty": 5000.0,
+      "price": 7.880250000000001,
+      "proceeds": 39401.25000000001
+    },
+    {
+      "timestamp": "2026-02-12T14:04:13.917032",
+      "symbol": "FFL",
+      "side": "SELL",
+      "qty": 247.0,
+      "price": 19.710600000000003,
+      "proceeds": 4868.5182
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.615114",
+      "symbol": "GHNI",
+      "side": "SELL",
+      "qty": 65.0,
+      "price": 930.6575250000001,
+      "proceeds": 60492.73912500001
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.658529",
+      "symbol": "MTL",
+      "side": "SELL",
+      "qty": 86.0,
+      "price": 551.87685,
+      "proceeds": 47461.4091
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.701609",
+      "symbol": "NRL",
+      "side": "SELL",
+      "qty": 98.0,
+      "price": 418.45125,
+      "proceeds": 41008.2225
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.742648",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 40.0,
+      "price": 831.97485,
+      "proceeds": 33278.994
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.785553",
+      "symbol": "CPHL",
+      "side": "SELL",
+      "qty": 817.0,
+      "price": 88.60792500000001,
+      "proceeds": 72392.674725
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.847626",
+      "symbol": "SEARL",
+      "side": "SELL",
+      "qty": 365.0,
+      "price": 116.00925000000001,
+      "proceeds": 42343.37625
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.888565",
+      "symbol": "PSO",
+      "side": "SELL",
+      "qty": 83.0,
+      "price": 453.46350000000007,
+      "proceeds": 37637.4705
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.952849",
+      "symbol": "DGKC",
+      "side": "SELL",
+      "qty": 22.0,
+      "price": 214.4625,
+      "proceeds": 4718.175
+    },
+    {
+      "timestamp": "2026-02-12T14:24:41.994024",
+      "symbol": "SSGC",
+      "side": "SELL",
+      "qty": 150.0,
+      "price": 32.129475,
+      "proceeds": 4819.42125
+    },
+    {
+      "timestamp": "2026-02-12T14:24:42.035465",
+      "symbol": "GAL",
+      "side": "SELL",
+      "qty": 9.0,
+      "price": 517.00425,
+      "proceeds": 4653.03825
+    },
+    {
+      "timestamp": "2026-02-12T14:24:42.123120",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 16.0,
+      "price": 288.77625,
+      "proceeds": 4620.42
+    },
+    {
+      "timestamp": "2026-02-12T14:24:42.179617",
+      "symbol": "FCCL",
+      "side": "SELL",
+      "qty": 91.0,
+      "price": 53.36625,
+      "proceeds": 4856.32875
+    },
+    {
+      "timestamp": "2026-02-12T14:45:09.069670",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 835,
+      "price": 90.02449999999999,
+      "cost": 75170.45749999999
+    },
+    {
+      "timestamp": "2026-02-12T14:45:09.233167",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 255,
+      "price": 294.73499999999996,
+      "cost": 75157.42499999999
+    },
+    {
+      "timestamp": "2026-02-12T14:45:09.394070",
+      "symbol": "CNERGY",
+      "side": "BUY",
+      "qty": 5000,
+      "price": 7.83955,
+      "cost": 39197.75
+    },
+    {
+      "timestamp": "2026-02-12T14:45:09.556860",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 32,
+      "price": 2324.7974999999997,
+      "cost": 74393.51999999999
+    },
+    {
+      "timestamp": "2026-02-12T14:45:09.717216",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 88,
+      "price": 846.1601249999999,
+      "cost": 74462.09099999999
+    },
+    {
+      "timestamp": "2026-02-12T14:45:09.879532",
+      "symbol": "LUCK",
+      "side": "BUY",
+      "qty": 137,
+      "price": 471.786525,
+      "cost": 64634.753925
+    },
+    {
+      "timestamp": "2026-02-12T14:45:10.042575",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 134,
+      "price": 423.05499999999995,
+      "cost": 56689.369999999995
+    },
+    {
+      "timestamp": "2026-02-12T14:45:10.060046",
+      "symbol": "SNGP",
+      "side": "BUY",
+      "qty": 45,
+      "price": 109.23239999999998,
+      "cost": 4915.458
+    },
+    {
+      "timestamp": "2026-02-12T14:45:10.064306",
+      "symbol": "FFL",
+      "side": "BUY",
+      "qty": 254,
+      "price": 19.699125,
+      "cost": 5003.5777499999995
+    },
+    {
+      "timestamp": "2026-02-12T15:07:58.625809",
+      "symbol": "NRL",
+      "side": "SELL",
+      "qty": 134.0,
+      "price": 426.42127500000004,
+      "proceeds": 57140.45085000001
+    },
+    {
+      "timestamp": "2026-02-12T15:07:58.657734",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 11,
+      "price": 428.558725,
+      "cost": 4714.145974999999
+    },
+    {
+      "timestamp": "2026-02-12T15:07:58.851273",
+      "symbol": "MLCF",
+      "side": "BUY",
+      "qty": 45,
+      "price": 112.11959999999999,
+      "cost": 5045.382
+    },
+    {
+      "timestamp": "2026-02-12T15:28:26.089757",
+      "symbol": "CPHL",
+      "side": "SELL",
+      "qty": 835.0,
+      "price": 90.77250000000001,
+      "proceeds": 75795.0375
+    },
+    {
+      "timestamp": "2026-02-12T15:28:26.116137",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 54,
+      "price": 91.22749999999999,
+      "cost": 4926.285
+    },
+    {
+      "timestamp": "2026-02-12T15:28:26.120628",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 8,
+      "price": 582.4525,
+      "cost": 4659.62
+    },
+    {
+      "timestamp": "2026-02-13T09:53:01.027167",
+      "symbol": "HUBC",
+      "side": "SELL",
+      "qty": 290.0,
+      "price": 222.37267500000002,
+      "proceeds": 64488.07575
+    },
+    {
+      "timestamp": "2026-02-13T09:53:01.372532",
+      "symbol": "GLAXO",
+      "side": "SELL",
+      "qty": 11.0,
+      "price": 412.915125,
+      "proceeds": 4542.066375
+    },
+    {
+      "timestamp": "2026-02-13T09:53:01.734070",
+      "symbol": "OGDC",
+      "side": "SELL",
+      "qty": 16.0,
+      "price": 292.76625,
+      "proceeds": 4684.26
+    },
+    {
+      "timestamp": "2026-02-13T09:53:02.091673",
+      "symbol": "MEBL",
+      "side": "SELL",
+      "qty": 10.0,
+      "price": 474.81,
+      "proceeds": 4748.1
+    },
+    {
+      "timestamp": "2026-02-13T09:53:02.434986",
+      "symbol": "ENGROH",
+      "side": "SELL",
+      "qty": 255.0,
+      "price": 288.766275,
+      "proceeds": 73635.400125
+    },
+    {
+      "timestamp": "2026-02-13T09:53:02.786125",
+      "symbol": "CNERGY",
+      "side": "SELL",
+      "qty": 5000.0,
+      "price": 7.740600000000001,
+      "proceeds": 38703.0
+    },
+    {
+      "timestamp": "2026-02-13T09:53:03.476347",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 88.0,
+      "price": 831.905025,
+      "proceeds": 73207.6422
+    },
+    {
+      "timestamp": "2026-02-13T09:53:03.796543",
+      "symbol": "LUCK",
+      "side": "SELL",
+      "qty": 137.0,
+      "price": 463.3587,
+      "proceeds": 63480.1419
+    },
+    {
+      "timestamp": "2026-02-13T09:53:04.160879",
+      "symbol": "SNGP",
+      "side": "SELL",
+      "qty": 45.0,
+      "price": 108.2886,
+      "proceeds": 4872.987
+    },
+    {
+      "timestamp": "2026-02-13T09:53:04.534877",
+      "symbol": "FFL",
+      "side": "SELL",
+      "qty": 254.0,
+      "price": 19.361475000000002,
+      "proceeds": 4917.81465
+    },
+    {
+      "timestamp": "2026-02-13T09:53:04.872314",
+      "symbol": "NRL",
+      "side": "SELL",
+      "qty": 11.0,
+      "price": 423.92752500000006,
+      "proceeds": 4663.202775000001
+    },
+    {
+      "timestamp": "2026-02-13T09:53:05.307699",
+      "symbol": "MLCF",
+      "side": "SELL",
+      "qty": 45.0,
+      "price": 109.92450000000001,
+      "proceeds": 4946.6025
+    },
+    {
+      "timestamp": "2026-02-13T09:53:05.645249",
+      "symbol": "CPHL",
+      "side": "SELL",
+      "qty": 54.0,
+      "price": 89.026875,
+      "proceeds": 4807.45125
+    },
+    {
+      "timestamp": "2026-02-13T09:53:05.978250",
+      "symbol": "FFC",
+      "side": "SELL",
+      "qty": 8.0,
+      "price": 573.5625,
+      "proceeds": 4588.5
+    },
+    {
+      "timestamp": "2026-02-13T09:53:15.193086",
+      "symbol": "ENGROH",
+      "side": "BUY",
+      "qty": 427,
+      "price": 290.213725,
+      "cost": 123921.26057500001
+    },
+    {
+      "timestamp": "2026-02-13T09:53:15.388764",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 988,
+      "price": 89.613475,
+      "cost": 88538.1133
+    },
+    {
+      "timestamp": "2026-02-13T09:53:15.685139",
+      "symbol": "CNERGY",
+      "side": "BUY",
+      "qty": 5000,
+      "price": 7.79945,
+      "cost": 38997.25
+    },
+    {
+      "timestamp": "2026-02-13T09:53:16.346743",
+      "symbol": "LUCK",
+      "side": "BUY",
+      "qty": 176,
+      "price": 466.66375,
+      "cost": 82132.81999999999
+    },
+    {
+      "timestamp": "2026-02-13T09:53:16.882495",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 77,
+      "price": 837.06745,
+      "cost": 64454.19365
+    },
+    {
+      "timestamp": "2026-02-13T09:53:17.485348",
+      "symbol": "SSGC",
+      "side": "BUY",
+      "qty": 1760,
+      "price": 32.831875,
+      "cost": 57784.09999999999
+    },
+    {
+      "timestamp": "2026-02-13T09:53:17.670373",
+      "symbol": "MLCF",
+      "side": "BUY",
+      "qty": 457,
+      "price": 110.4755,
+      "cost": 50487.3035
+    },
+    {
+      "timestamp": "2026-02-13T10:13:49.984009",
+      "symbol": "ATRL",
+      "side": "SELL",
+      "qty": 77.0,
+      "price": 836.752875,
+      "proceeds": 64429.971375
+    },
+    {
+      "timestamp": "2026-02-13T10:13:50.125376",
+      "symbol": "NRL",
+      "side": "BUY",
+      "qty": 11,
+      "price": 429.07,
+      "cost": 4719.7699999999995
+    },
+    {
+      "timestamp": "2026-02-13T10:34:21.289727",
+      "symbol": "SAZEW",
+      "side": "SELL",
+      "qty": 32.0,
+      "price": 2325.1725,
+      "proceeds": 74405.52
+    },
+    {
+      "timestamp": "2026-02-13T10:34:21.376598",
+      "symbol": "MEBL",
+      "side": "BUY",
+      "qty": 10,
+      "price": 484.2075,
+      "cost": 4842.075
+    },
+    {
+      "timestamp": "2026-02-13T10:34:21.386563",
+      "symbol": "SYS",
+      "side": "BUY",
+      "qty": 34,
+      "price": 146.30485,
+      "cost": 4974.3649
+    },
+    {
+      "timestamp": "2026-02-13T10:54:55.866724",
+      "symbol": "SEARL",
+      "side": "BUY",
+      "qty": 42,
+      "price": 117.06192499999999,
+      "cost": 4916.60085
+    },
+    {
+      "timestamp": "2026-02-13T11:35:55.330751",
+      "symbol": "OGDC",
+      "side": "BUY",
+      "qty": 17,
+      "price": 292.238775,
+      "cost": 4968.059174999999
+    },
+    {
+      "timestamp": "2026-02-13T11:35:55.335420",
+      "symbol": "GHNI",
+      "side": "BUY",
+      "qty": 5,
+      "price": 952.375,
+      "cost": 4761.875
+    },
+    {
+      "timestamp": "2026-02-13T12:16:48.223568",
+      "symbol": "PAEL",
+      "side": "BUY",
+      "qty": 92,
+      "price": 54.135,
+      "cost": 4980.42
+    },
+    {
+      "timestamp": "2026-02-13T12:37:14.683957",
+      "symbol": "CPHL",
+      "side": "SELL",
+      "qty": 988.0,
+      "price": 90.03435,
+      "proceeds": 88953.9378
+    },
+    {
+      "timestamp": "2026-02-13T12:57:41.542845",
+      "symbol": "SAZEW",
+      "side": "BUY",
+      "qty": 29,
+      "price": 2352.656975,
+      "cost": 68227.052275
+    },
+    {
+      "timestamp": "2026-02-13T12:57:41.708281",
+      "symbol": "CPHL",
+      "side": "BUY",
+      "qty": 577,
+      "price": 90.48565,
+      "cost": 52210.22005
+    },
+    {
+      "timestamp": "2026-02-13T12:57:41.871314",
+      "symbol": "GAL",
+      "side": "BUY",
+      "qty": 92,
+      "price": 516.3476499999999,
+      "cost": 47503.983799999995
+    },
+    {
+      "timestamp": "2026-02-13T12:57:42.041544",
+      "symbol": "ATRL",
+      "side": "BUY",
+      "qty": 50,
+      "price": 840.0949999999999,
+      "cost": 42004.74999999999
+    },
+    {
+      "timestamp": "2026-02-13T12:57:42.205138",
+      "symbol": "PRL",
+      "side": "BUY",
+      "qty": 1046,
+      "price": 36.089999999999996,
+      "cost": 37750.14
+    },
+    {
+      "timestamp": "2026-02-13T12:57:42.381063",
+      "symbol": "HUBC",
+      "side": "BUY",
+      "qty": 151,
+      "price": 222.28432499999997,
+      "cost": 33564.93307499999
+    },
+    {
+      "timestamp": "2026-02-13T12:57:42.545977",
+      "symbol": "FCCL",
+      "side": "BUY",
+      "qty": 545,
+      "price": 54.826724999999996,
+      "cost": 29880.565124999997
+    },
+    {
+      "timestamp": "2026-02-13T12:57:42.721205",
+      "symbol": "FFC",
+      "side": "BUY",
+      "qty": 45,
+      "price": 579.34475,
+      "cost": 26070.51375
+    },
+    {
+      "timestamp": "2026-02-13T13:18:09.603603",
+      "symbol": "CNERGY",
+      "side": "SELL",
+      "qty": 5000.0,
+      "price": 7.8603000000000005,
+      "proceeds": 39301.5
+    },
+    {
+      "timestamp": "2026-02-13T13:38:41.886746",
+      "symbol": "MLCF",
+      "side": "SELL",
+      "qty": 457.0,
+      "price": 110.62275000000001,
+      "proceeds": 50554.596750000004
+    }
+  ],
+  "equity_history": [
+    {
+      "timestamp": "2026-01-26T01:42:31.574400",
+      "equity": 1000000.0,
+      "cash": 389560.88795
+    },
+    {
+      "timestamp": "2026-01-27T09:37:42.860379",
+      "equity": 999231.7152499999,
+      "cash": 450429.41524999996
+    },
+    {
+      "timestamp": "2026-01-27T09:58:15.007072",
+      "equity": 1000507.3532499999,
+      "cash": 544829.62325
+    },
+    {
+      "timestamp": "2026-01-27T10:18:30.620664",
+      "equity": 1000199.1795,
+      "cash": 468963.1607499999
+    },
+    {
+      "timestamp": "2026-01-27T10:38:49.214196",
+      "equity": 1000052.94575,
+      "cash": 543817.5557499999
+    },
+    {
+      "timestamp": "2026-01-27T10:59:09.795328",
+      "equity": 998866.80575,
+      "cash": 470740.27814999997
+    },
+    {
+      "timestamp": "2026-01-27T11:19:37.416522",
+      "equity": 999019.34815,
+      "cash": 470740.27814999997
+    },
+    {
+      "timestamp": "2026-01-27T11:40:00.076196",
+      "equity": 997495.83815,
+      "cash": 470740.27814999997
+    },
+    {
+      "timestamp": "2026-01-27T12:00:24.416456",
+      "equity": 996437.5458249999,
+      "cash": 516957.375825
+    },
+    {
+      "timestamp": "2026-01-27T12:20:50.907669",
+      "equity": 997356.2558250001,
+      "cash": 591801.795825
+    },
+    {
+      "timestamp": "2026-01-27T12:41:18.922170",
+      "equity": 998284.0758250001,
+      "cash": 270691.64237500005
+    },
+    {
+      "timestamp": "2026-01-27T13:01:37.407831",
+      "equity": 995704.8386250001,
+      "cash": 345816.85862500005
+    },
+    {
+      "timestamp": "2026-01-28T09:34:58.203478",
+      "equity": 994870.5461000002,
+      "cash": 387916.7761000001
+    },
+    {
+      "timestamp": "2026-01-28T09:55:17.890422",
+      "equity": 990735.8891,
+      "cash": 513397.0891000001
+    },
+    {
+      "timestamp": "2026-01-28T10:15:40.288369",
+      "equity": 990799.5737000001,
+      "cash": 574514.0737000001
+    },
+    {
+      "timestamp": "2026-01-28T10:35:56.674699",
+      "equity": 991309.8037,
+      "cash": 724294.6837
+    },
+    {
+      "timestamp": "2026-01-28T10:56:12.578660",
+      "equity": 989977.1037000001,
+      "cash": 335496.8330000001
+    },
+    {
+      "timestamp": "2026-01-28T11:16:28.569614",
+      "equity": 988431.7930000001,
+      "cash": 335496.8330000001
+    },
+    {
+      "timestamp": "2026-01-28T11:36:47.771192",
+      "equity": 987443.2030000001,
+      "cash": 335496.8330000001
+    },
+    {
+      "timestamp": "2026-01-28T11:57:05.913903",
+      "equity": 987503.7030000001,
+      "cash": 335496.8330000001
+    },
+    {
+      "timestamp": "2026-01-28T12:17:28.371812",
+      "equity": 989113.7540000001,
+      "cash": 486382.2740000001
+    },
+    {
+      "timestamp": "2026-01-28T12:37:45.489186",
+      "equity": 989931.224,
+      "cash": 486382.2740000001
+    },
+    {
+      "timestamp": "2026-01-28T12:58:00.895032",
+      "equity": 990176.4878250001,
+      "cash": 627686.5978250001
+    },
+    {
+      "timestamp": "2026-01-28T13:18:18.088060",
+      "equity": 989861.4978250001,
+      "cash": 327190.0899750001
+    },
+    {
+      "timestamp": "2026-01-29T09:38:09.823130",
+      "equity": 991217.665425,
+      "cash": 743177.335425
+    },
+    {
+      "timestamp": "2026-01-29T09:58:27.745664",
+      "equity": 988540.3604250001,
+      "cash": 890976.9104250001
+    },
+    {
+      "timestamp": "2026-01-29T10:18:54.789559",
+      "equity": 988333.9004250001,
+      "cash": 890976.9104250001
+    },
+    {
+      "timestamp": "2026-01-29T10:39:14.112912",
+      "equity": 987616.6156500002,
+      "cash": 987616.6156500002
+    },
+    {
+      "timestamp": "2026-01-30T10:20:10.139632",
+      "equity": 992428.9100250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T10:40:40.461592",
+      "equity": 991553.4200250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T11:08:42.767599",
+      "equity": 990134.100025,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T11:29:10.220492",
+      "equity": 990354.3900250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T11:49:39.524612",
+      "equity": 991357.840025,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T12:10:05.780900",
+      "equity": 992358.1400250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T14:32:55.045542",
+      "equity": 996304.3900250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T14:53:15.786525",
+      "equity": 992629.3900250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T15:13:37.276602",
+      "equity": 992678.3900250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T15:33:57.115501",
+      "equity": 993452.100025,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T15:54:18.774674",
+      "equity": 993276.8900250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T16:14:37.987879",
+      "equity": 991765.9400250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T16:34:59.007164",
+      "equity": 992340.6400250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-02-02T09:26:29.012975",
+      "equity": 991611.3800250001,
+      "cash": 538807.1400250001
+    },
+    {
+      "timestamp": "2026-02-02T09:46:59.232295",
+      "equity": 998797.3469250001,
+      "cash": 847247.3469250001
+    },
+    {
+      "timestamp": "2026-02-03T09:37:16.499314",
+      "equity": 1000897.3469250002,
+      "cash": 346018.09867500025
+    },
+    {
+      "timestamp": "2026-02-03T09:57:48.985815",
+      "equity": 1003536.6005500003,
+      "cash": 500350.5505500003
+    },
+    {
+      "timestamp": "2026-02-03T11:06:15.643975",
+      "equity": 1002546.1605500004,
+      "cash": 500350.5505500003
+    },
+    {
+      "timestamp": "2026-02-03T11:26:42.216824",
+      "equity": 1002183.1005500003,
+      "cash": 500350.5505500003
+    },
+    {
+      "timestamp": "2026-02-04T09:31:31.535201",
+      "equity": 996808.7470500005,
+      "cash": 324346.41557500046
+    },
+    {
+      "timestamp": "2026-02-04T09:52:00.416168",
+      "equity": 999042.8730750005,
+      "cash": 410206.89807500044
+    },
+    {
+      "timestamp": "2026-02-04T10:12:25.858799",
+      "equity": 999353.5545250005,
+      "cash": 477845.69930000044
+    },
+    {
+      "timestamp": "2026-02-04T10:32:50.945143",
+      "equity": 998744.7174250004,
+      "cash": 619268.0074250004
+    },
+    {
+      "timestamp": "2026-02-04T10:53:11.444506",
+      "equity": 998525.6474250004,
+      "cash": 619268.0074250004
+    },
+    {
+      "timestamp": "2026-02-04T11:13:34.474452",
+      "equity": 998631.8374250005,
+      "cash": 619268.0074250004
+    },
+    {
+      "timestamp": "2026-02-04T11:33:58.203500",
+      "equity": 998342.9574250004,
+      "cash": 619268.0074250004
+    },
+    {
+      "timestamp": "2026-02-04T11:54:20.841045",
+      "equity": 996592.9723000004,
+      "cash": 320844.84930000035
+    },
+    {
+      "timestamp": "2026-02-04T12:14:48.721607",
+      "equity": 992824.8918000003,
+      "cash": 373479.93180000037
+    },
+    {
+      "timestamp": "2026-02-04T13:29:23.465718",
+      "equity": 993699.9918000004,
+      "cash": 522865.53180000035
+    },
+    {
+      "timestamp": "2026-02-04T13:49:43.641896",
+      "equity": 993979.8818000003,
+      "cash": 522865.53180000035
+    },
+    {
+      "timestamp": "2026-02-04T14:10:07.197921",
+      "equity": 993809.6868000003,
+      "cash": 527412.1368000003
+    },
+    {
+      "timestamp": "2026-02-04T14:30:29.970433",
+      "equity": 995219.2768000003,
+      "cash": 378012.2284500004
+    },
+    {
+      "timestamp": "2026-02-04T14:50:53.053090",
+      "equity": 995551.8847000004,
+      "cash": 477372.7047000004
+    },
+    {
+      "timestamp": "2026-02-04T15:11:16.527283",
+      "equity": 994922.0180500005,
+      "cash": 627016.3180500005
+    },
+    {
+      "timestamp": "2026-02-04T15:31:42.908269",
+      "equity": 995842.1180500004,
+      "cash": 478654.9896750005
+    },
+    {
+      "timestamp": "2026-02-06T10:48:20.220176",
+      "equity": 986840.8409250006,
+      "cash": 413036.2066750008
+    },
+    {
+      "timestamp": "2026-02-06T11:08:41.749430",
+      "equity": 986510.2431750008,
+      "cash": 493472.0131750008
+    },
+    {
+      "timestamp": "2026-02-06T11:29:04.433459",
+      "equity": 987594.3531750008,
+      "cash": 625705.6831750007
+    },
+    {
+      "timestamp": "2026-02-06T11:49:31.303798",
+      "equity": 987300.2931750007,
+      "cash": 475474.04067500075
+    },
+    {
+      "timestamp": "2026-02-06T12:09:55.787702",
+      "equity": 986743.3131750007,
+      "cash": 588765.1031750008
+    },
+    {
+      "timestamp": "2026-02-06T14:32:31.245854",
+      "equity": 986825.3031750007,
+      "cash": 588765.1031750008
+    },
+    {
+      "timestamp": "2026-02-06T14:52:56.513636",
+      "equity": 984145.6631750008,
+      "cash": 588765.1031750008
+    },
+    {
+      "timestamp": "2026-02-06T15:13:17.870852",
+      "equity": 984786.2781750008,
+      "cash": 588741.9131750008
+    },
+    {
+      "timestamp": "2026-02-06T15:33:40.299780",
+      "equity": 980980.2399250008,
+      "cash": 681191.5099250008
+    },
+    {
+      "timestamp": "2026-02-06T15:54:04.340800",
+      "equity": 982076.4799250008,
+      "cash": 676390.1364250008
+    },
+    {
+      "timestamp": "2026-02-06T16:14:23.598658",
+      "equity": 982195.5364250009,
+      "cash": 526276.5884250009
+    },
+    {
+      "timestamp": "2026-02-06T16:34:44.311080",
+      "equity": 982251.5656750009,
+      "cash": 672308.8154250009
+    },
+    {
+      "timestamp": "2026-02-06T16:55:07.326406",
+      "equity": 982079.9454250009,
+      "cash": 672308.8154250009
+    },
+    {
+      "timestamp": "2026-02-09T09:32:31.516828",
+      "equity": 984053.4554250009,
+      "cash": 672308.8154250009
+    },
+    {
+      "timestamp": "2026-02-09T09:53:31.731566",
+      "equity": 982969.3076750009,
+      "cash": 255685.9692000009
+    },
+    {
+      "timestamp": "2026-02-09T10:13:41.699878",
+      "equity": 978127.3966750009,
+      "cash": 260088.0264250009
+    },
+    {
+      "timestamp": "2026-02-09T10:34:05.743862",
+      "equity": 977749.3041500009,
+      "cash": 254850.3592750009
+    },
+    {
+      "timestamp": "2026-02-09T10:54:25.530827",
+      "equity": 973893.8692750009,
+      "cash": 250229.7265000009
+    },
+    {
+      "timestamp": "2026-02-09T11:14:47.408354",
+      "equity": 971998.119500001,
+      "cash": 392006.3845000009
+    },
+    {
+      "timestamp": "2026-02-09T11:35:09.109614",
+      "equity": 967853.4715000009,
+      "cash": 557460.911500001
+    },
+    {
+      "timestamp": "2026-02-09T11:55:26.067740",
+      "equity": 971346.361500001,
+      "cash": 552532.721750001
+    },
+    {
+      "timestamp": "2026-02-09T12:15:40.917779",
+      "equity": 970474.424250001,
+      "cash": 547677.199000001
+    },
+    {
+      "timestamp": "2026-02-09T12:36:02.101358",
+      "equity": 971075.838100001,
+      "cash": 547652.8772000009
+    },
+    {
+      "timestamp": "2026-02-09T12:56:23.576539",
+      "equity": 970961.2505500008,
+      "cash": 552580.2945500008
+    },
+    {
+      "timestamp": "2026-02-09T13:16:36.384011",
+      "equity": 970377.8035500008,
+      "cash": 552555.5725500007
+    },
+    {
+      "timestamp": "2026-02-09T13:37:02.019645",
+      "equity": 969879.1525500007,
+      "cash": 547673.3975500007
+    },
+    {
+      "timestamp": "2026-02-09T13:58:41.984104",
+      "equity": 967131.2105500008,
+      "cash": 750338.8525000007
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.692102",
+      "equity": 966161.9827500007,
+      "cash": 300590.34592500067
+    },
+    {
+      "timestamp": "2026-02-09T14:39:34.294079",
+      "equity": 967363.7539250007,
+      "cash": 389877.64935000066
+    },
+    {
+      "timestamp": "2026-02-09T14:59:57.545986",
+      "equity": 969362.5793500006,
+      "cash": 389877.64935000066
+    },
+    {
+      "timestamp": "2026-02-09T15:20:23.363869",
+      "equity": 970940.7393500006,
+      "cash": 384922.77305000066
+    },
+    {
+      "timestamp": "2026-02-09T15:40:44.933552",
+      "equity": 970506.9730500007,
+      "cash": 384922.77305000066
+    },
+    {
+      "timestamp": "2026-02-10T09:35:07.116533",
+      "equity": 974064.1306000007,
+      "cash": 524908.5290000007
+    },
+    {
+      "timestamp": "2026-02-10T09:55:34.901584",
+      "equity": 973614.9304750008,
+      "cash": 599983.4031000007
+    },
+    {
+      "timestamp": "2026-02-10T10:16:05.416044",
+      "equity": 973945.6931000007,
+      "cash": 637789.5981000008
+    },
+    {
+      "timestamp": "2026-02-10T10:36:33.809365",
+      "equity": 972869.1581000008,
+      "cash": 633071.0110500008
+    },
+    {
+      "timestamp": "2026-02-10T10:57:14.971843",
+      "equity": 973571.0610500008,
+      "cash": 633071.0110500008
+    },
+    {
+      "timestamp": "2026-02-10T11:17:43.833898",
+      "equity": 973389.0610500008,
+      "cash": 628117.6585500007
+    },
+    {
+      "timestamp": "2026-02-10T12:41:43.488477",
+      "equity": 971690.2337500006,
+      "cash": 633111.0612500006
+    },
+    {
+      "timestamp": "2026-02-10T13:02:20.142595",
+      "equity": 971420.2575000005,
+      "cash": 632965.5790250006
+    },
+    {
+      "timestamp": "2026-02-10T13:22:57.152724",
+      "equity": 971112.8990250005,
+      "cash": 623568.2442750005
+    },
+    {
+      "timestamp": "2026-02-10T13:43:36.793926",
+      "equity": 970134.3742750005,
+      "cash": 628336.2942750006
+    },
+    {
+      "timestamp": "2026-02-10T14:04:13.302064",
+      "equity": 970714.6892750005,
+      "cash": 624362.9382750004
+    },
+    {
+      "timestamp": "2026-02-10T14:38:13.282442",
+      "equity": 970725.0582750004,
+      "cash": 619556.9532750004
+    },
+    {
+      "timestamp": "2026-02-10T15:09:05.473304",
+      "equity": 969940.6234750005,
+      "cash": 618740.0072250004
+    },
+    {
+      "timestamp": "2026-02-10T15:29:51.032921",
+      "equity": 969268.1160250005,
+      "cash": 669904.2560250005
+    },
+    {
+      "timestamp": "2026-02-11T09:35:37.636397",
+      "equity": 970146.2107000006,
+      "cash": 338866.94175000064
+    },
+    {
+      "timestamp": "2026-02-11T09:56:04.564671",
+      "equity": 967963.6197500007,
+      "cash": 135676.56625000064
+    },
+    {
+      "timestamp": "2026-02-11T10:16:34.011961",
+      "equity": 968906.2136250007,
+      "cash": 287768.43362500065
+    },
+    {
+      "timestamp": "2026-02-11T10:37:03.438975",
+      "equity": 972119.4036250005,
+      "cash": 303049.9771250006
+    },
+    {
+      "timestamp": "2026-02-11T10:57:32.453997",
+      "equity": 971313.4621250007,
+      "cash": 363514.09582500067
+    },
+    {
+      "timestamp": "2026-02-11T11:18:02.741984",
+      "equity": 970294.5133250006,
+      "cash": 365087.2144750007
+    },
+    {
+      "timestamp": "2026-02-11T11:38:31.527953",
+      "equity": 968514.6419750007,
+      "cash": 429653.2432250007
+    },
+    {
+      "timestamp": "2026-02-11T11:59:03.010796",
+      "equity": 968531.2132250007,
+      "cash": 428664.2569250007
+    },
+    {
+      "timestamp": "2026-02-11T12:19:30.137087",
+      "equity": 968996.3969250007,
+      "cash": 428664.2569250007
+    },
+    {
+      "timestamp": "2026-02-11T12:39:58.656434",
+      "equity": 970107.9769250007,
+      "cash": 428664.2569250007
+    },
+    {
+      "timestamp": "2026-02-11T13:00:26.511615",
+      "equity": 970335.9269250007,
+      "cash": 428664.2569250007
+    },
+    {
+      "timestamp": "2026-02-11T13:20:54.752621",
+      "equity": 970955.0069250007,
+      "cash": 428664.2569250007
+    },
+    {
+      "timestamp": "2026-02-11T16:49:03.950587",
+      "equity": 968950.3801250007,
+      "cash": 429820.0801250007
+    },
+    {
+      "timestamp": "2026-02-12T09:37:32.228496",
+      "equity": 964500.5665500007,
+      "cash": 319500.06795000075
+    },
+    {
+      "timestamp": "2026-02-12T09:58:02.060250",
+      "equity": 965231.2556500008,
+      "cash": 413479.3803500008
+    },
+    {
+      "timestamp": "2026-02-12T10:18:29.833576",
+      "equity": 962001.5338000008,
+      "cash": 486479.0438000008
+    },
+    {
+      "timestamp": "2026-02-12T10:39:37.827637",
+      "equity": 961886.5480250008,
+      "cash": 570662.8495250008
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.898583",
+      "equity": 961058.0570250009,
+      "cash": 238398.1798500009
+    },
+    {
+      "timestamp": "2026-02-12T11:20:36.040211",
+      "equity": 956985.0619500009,
+      "cash": 294246.4352500009
+    },
+    {
+      "timestamp": "2026-02-12T11:41:02.669506",
+      "equity": 959335.1765000009,
+      "cash": 353648.1390000009
+    },
+    {
+      "timestamp": "2026-02-12T12:01:30.749160",
+      "equity": 958899.8858750009,
+      "cash": 382870.7621250009
+    },
+    {
+      "timestamp": "2026-02-12T12:21:58.033140",
+      "equity": 958707.9466250008,
+      "cash": 382898.4831250009
+    },
+    {
+      "timestamp": "2026-02-12T12:42:25.059889",
+      "equity": 958117.3660250008,
+      "cash": 382921.2664250009
+    },
+    {
+      "timestamp": "2026-02-12T13:02:51.244755",
+      "equity": 956725.4006750009,
+      "cash": 374240.7399250009
+    },
+    {
+      "timestamp": "2026-02-12T13:23:18.489775",
+      "equity": 954588.962425001,
+      "cash": 430235.4024250009
+    },
+    {
+      "timestamp": "2026-02-12T13:43:45.751288",
+      "equity": 952686.298875001,
+      "cash": 463219.27415000094
+    },
+    {
+      "timestamp": "2026-02-12T14:04:14.066509",
+      "equity": 951605.342350001,
+      "cash": 507489.04235000093
+    },
+    {
+      "timestamp": "2026-02-12T14:24:42.309072",
+      "equity": 944610.391800001,
+      "cash": 865771.3118000011
+    },
+    {
+      "timestamp": "2026-02-12T14:45:10.068214",
+      "equity": 944570.0718000012,
+      "cash": 396146.90862500115
+    },
+    {
+      "timestamp": "2026-02-12T15:07:58.855345",
+      "equity": 946250.5194750011,
+      "cash": 443527.8315000012
+    },
+    {
+      "timestamp": "2026-02-12T15:28:26.124756",
+      "equity": 946277.1890000012,
+      "cash": 509736.96400000126
+    },
+    {
+      "timestamp": "2026-02-13T09:53:17.731679",
+      "equity": 940694.2085250015,
+      "cash": 359707.16750000155
+    },
+    {
+      "timestamp": "2026-02-13T10:13:50.139628",
+      "equity": 938351.7788750016,
+      "cash": 419417.36887500156
+    },
+    {
+      "timestamp": "2026-02-13T10:34:21.396702",
+      "equity": 938209.2288750017,
+      "cash": 484006.4489750016
+    },
+    {
+      "timestamp": "2026-02-13T10:54:55.885967",
+      "equity": 940476.3289750016,
+      "cash": 479089.8481250016
+    },
+    {
+      "timestamp": "2026-02-13T11:15:29.490470",
+      "equity": 938117.2481250016,
+      "cash": 479089.8481250016
+    },
+    {
+      "timestamp": "2026-02-13T11:35:55.339337",
+      "equity": 936834.6181250017,
+      "cash": 469359.9139500016
+    },
+    {
+      "timestamp": "2026-02-13T11:56:22.261737",
+      "equity": 938562.8039500015,
+      "cash": 469359.9139500016
+    },
+    {
+      "timestamp": "2026-02-13T12:16:48.228426",
+      "equity": 938736.8139500016,
+      "cash": 464379.4939500016
+    },
+    {
+      "timestamp": "2026-02-13T12:37:14.714942",
+      "equity": 938501.4517500016,
+      "cash": 553333.4317500016
+    },
+    {
+      "timestamp": "2026-02-13T13:18:09.627632",
+      "equity": 937562.0236750016,
+      "cash": 255422.77367500158
+    },
+    {
+      "timestamp": "2026-02-13T13:38:41.912068",
+      "equity": 937435.3204250016,
+      "cash": 305977.3704250016
+    }
+  ],
+  "equity_snapshots": [
+    {
+      "timestamp": "2026-01-26T01:42:31.574394",
+      "equity": 1000000.0
+    },
+    {
+      "timestamp": "2026-01-27T09:37:42.860352",
+      "equity": 999231.7152499999
+    },
+    {
+      "timestamp": "2026-01-27T09:58:15.007060",
+      "equity": 1000507.3532499999
+    },
+    {
+      "timestamp": "2026-01-27T10:18:30.620653",
+      "equity": 1000199.1795
+    },
+    {
+      "timestamp": "2026-01-27T10:38:49.214185",
+      "equity": 1000052.94575
+    },
+    {
+      "timestamp": "2026-01-27T10:59:09.795320",
+      "equity": 998866.80575
+    },
+    {
+      "timestamp": "2026-01-27T11:19:37.416514",
+      "equity": 999019.34815
+    },
+    {
+      "timestamp": "2026-01-27T11:40:00.076189",
+      "equity": 997495.83815
+    },
+    {
+      "timestamp": "2026-01-27T12:00:24.416448",
+      "equity": 996437.5458249999
+    },
+    {
+      "timestamp": "2026-01-27T12:20:50.907662",
+      "equity": 997356.2558250001
+    },
+    {
+      "timestamp": "2026-01-27T12:41:18.922161",
+      "equity": 998284.0758250001
+    },
+    {
+      "timestamp": "2026-01-27T13:01:37.407824",
+      "equity": 995704.8386250001
+    },
+    {
+      "timestamp": "2026-01-28T09:34:58.203468",
+      "equity": 994870.5461000002
+    },
+    {
+      "timestamp": "2026-01-28T09:55:17.890413",
+      "equity": 990735.8891
+    },
+    {
+      "timestamp": "2026-01-28T10:15:40.288358",
+      "equity": 990799.5737000001
+    },
+    {
+      "timestamp": "2026-01-28T10:35:56.674694",
+      "equity": 991309.8037
+    },
+    {
+      "timestamp": "2026-01-28T10:56:12.578653",
+      "equity": 989977.1037000001
+    },
+    {
+      "timestamp": "2026-01-28T11:16:28.569608",
+      "equity": 988431.7930000001
+    },
+    {
+      "timestamp": "2026-01-28T11:36:47.771181",
+      "equity": 987443.2030000001
+    },
+    {
+      "timestamp": "2026-01-28T11:57:05.913897",
+      "equity": 987503.7030000001
+    },
+    {
+      "timestamp": "2026-01-28T12:17:28.371805",
+      "equity": 989113.7540000001
+    },
+    {
+      "timestamp": "2026-01-28T12:37:45.489180",
+      "equity": 989931.224
+    },
+    {
+      "timestamp": "2026-01-28T12:58:00.895026",
+      "equity": 990176.4878250001
+    },
+    {
+      "timestamp": "2026-01-28T13:18:18.088051",
+      "equity": 989861.4978250001
+    },
+    {
+      "timestamp": "2026-01-29T09:38:09.823100",
+      "equity": 991217.665425
+    },
+    {
+      "timestamp": "2026-01-29T09:58:27.745646",
+      "equity": 988540.3604250001
+    },
+    {
+      "timestamp": "2026-01-29T10:18:54.789551",
+      "equity": 988333.9004250001
+    },
+    {
+      "timestamp": "2026-01-29T10:39:14.112901",
+      "equity": 987616.6156500002
+    },
+    {
+      "timestamp": "2026-01-30T10:20:10.139512",
+      "equity": 992428.9100250001
+    },
+    {
+      "timestamp": "2026-01-30T10:40:40.461560",
+      "equity": 991553.4200250001
+    },
+    {
+      "timestamp": "2026-01-30T11:08:42.767588",
+      "equity": 990134.100025
+    },
+    {
+      "timestamp": "2026-01-30T11:29:10.220482",
+      "equity": 990354.3900250001
+    },
+    {
+      "timestamp": "2026-01-30T11:49:39.524594",
+      "equity": 991357.840025
+    },
+    {
+      "timestamp": "2026-01-30T12:10:05.780894",
+      "equity": 992358.1400250001
+    },
+    {
+      "timestamp": "2026-01-30T14:32:55.045534",
+      "equity": 996304.3900250001
+    },
+    {
+      "timestamp": "2026-01-30T14:53:15.786518",
+      "equity": 992629.3900250001
+    },
+    {
+      "timestamp": "2026-01-30T15:13:37.276592",
+      "equity": 992678.3900250001
+    },
+    {
+      "timestamp": "2026-01-30T15:33:57.115492",
+      "equity": 993452.100025
+    },
+    {
+      "timestamp": "2026-01-30T15:54:18.774665",
+      "equity": 993276.8900250001
+    },
+    {
+      "timestamp": "2026-01-30T16:14:37.987874",
+      "equity": 991765.9400250001
+    },
+    {
+      "timestamp": "2026-01-30T16:34:59.007156",
+      "equity": 992340.6400250001
+    },
+    {
+      "timestamp": "2026-02-02T09:26:29.012940",
+      "equity": 991611.3800250001
+    },
+    {
+      "timestamp": "2026-02-02T09:46:59.232252",
+      "equity": 998797.3469250001
+    },
+    {
+      "timestamp": "2026-02-03T09:37:16.499282",
+      "equity": 1000897.3469250002
+    },
+    {
+      "timestamp": "2026-02-03T09:57:48.985774",
+      "equity": 1003536.6005500003
+    },
+    {
+      "timestamp": "2026-02-03T11:06:15.643959",
+      "equity": 1002546.1605500004
+    },
+    {
+      "timestamp": "2026-02-03T11:26:42.216776",
+      "equity": 1002183.1005500003
+    },
+    {
+      "timestamp": "2026-02-04T09:31:31.535190",
+      "equity": 996808.7470500005
+    },
+    {
+      "timestamp": "2026-02-04T09:52:00.416159",
+      "equity": 999042.8730750005
+    },
+    {
+      "timestamp": "2026-02-04T10:12:25.858791",
+      "equity": 999353.5545250005
+    },
+    {
+      "timestamp": "2026-02-04T10:32:50.945137",
+      "equity": 998744.7174250004
+    },
+    {
+      "timestamp": "2026-02-04T10:53:11.444495",
+      "equity": 998525.6474250004
+    },
+    {
+      "timestamp": "2026-02-04T11:13:34.474439",
+      "equity": 998631.8374250005
+    },
+    {
+      "timestamp": "2026-02-04T11:33:58.203489",
+      "equity": 998342.9574250004
+    },
+    {
+      "timestamp": "2026-02-04T11:54:20.841035",
+      "equity": 996592.9723000004
+    },
+    {
+      "timestamp": "2026-02-04T12:14:48.721600",
+      "equity": 992824.8918000003
+    },
+    {
+      "timestamp": "2026-02-04T13:29:23.465707",
+      "equity": 993699.9918000004
+    },
+    {
+      "timestamp": "2026-02-04T13:49:43.641887",
+      "equity": 993979.8818000003
+    },
+    {
+      "timestamp": "2026-02-04T14:10:07.197894",
+      "equity": 993809.6868000003
+    },
+    {
+      "timestamp": "2026-02-04T14:30:29.970424",
+      "equity": 995219.2768000003
+    },
+    {
+      "timestamp": "2026-02-04T14:50:53.053078",
+      "equity": 995551.8847000004
+    },
+    {
+      "timestamp": "2026-02-04T15:11:16.527271",
+      "equity": 994922.0180500005
+    },
+    {
+      "timestamp": "2026-02-04T15:31:42.908257",
+      "equity": 995842.1180500004
+    },
+    {
+      "timestamp": "2026-02-06T10:48:20.220165",
+      "equity": 986840.8409250006
+    },
+    {
+      "timestamp": "2026-02-06T11:08:41.749420",
+      "equity": 986510.2431750008
+    },
+    {
+      "timestamp": "2026-02-06T11:29:04.433448",
+      "equity": 987594.3531750008
+    },
+    {
+      "timestamp": "2026-02-06T11:49:31.303789",
+      "equity": 987300.2931750007
+    },
+    {
+      "timestamp": "2026-02-06T12:09:55.787693",
+      "equity": 986743.3131750007
+    },
+    {
+      "timestamp": "2026-02-06T14:32:31.245847",
+      "equity": 986825.3031750007
+    },
+    {
+      "timestamp": "2026-02-06T14:52:56.513625",
+      "equity": 984145.6631750008
+    },
+    {
+      "timestamp": "2026-02-06T15:13:17.870841",
+      "equity": 984786.2781750008
+    },
+    {
+      "timestamp": "2026-02-06T15:33:40.299768",
+      "equity": 980980.2399250008
+    },
+    {
+      "timestamp": "2026-02-06T15:54:04.340789",
+      "equity": 982076.4799250008
+    },
+    {
+      "timestamp": "2026-02-06T16:14:23.598647",
+      "equity": 982195.5364250009
+    },
+    {
+      "timestamp": "2026-02-06T16:34:44.311069",
+      "equity": 982251.5656750009
+    },
+    {
+      "timestamp": "2026-02-06T16:55:07.326395",
+      "equity": 982079.9454250009
+    },
+    {
+      "timestamp": "2026-02-09T09:32:31.516814",
+      "equity": 984053.4554250009
+    },
+    {
+      "timestamp": "2026-02-09T09:53:31.731558",
+      "equity": 982969.3076750009
+    },
+    {
+      "timestamp": "2026-02-09T10:13:41.699866",
+      "equity": 978127.3966750009
+    },
+    {
+      "timestamp": "2026-02-09T10:34:05.743852",
+      "equity": 977749.3041500009
+    },
+    {
+      "timestamp": "2026-02-09T10:54:25.530819",
+      "equity": 973893.8692750009
+    },
+    {
+      "timestamp": "2026-02-09T11:14:47.408347",
+      "equity": 971998.119500001
+    },
+    {
+      "timestamp": "2026-02-09T11:35:09.109606",
+      "equity": 967853.4715000009
+    },
+    {
+      "timestamp": "2026-02-09T11:55:26.067728",
+      "equity": 971346.361500001
+    },
+    {
+      "timestamp": "2026-02-09T12:15:40.917766",
+      "equity": 970474.424250001
+    },
+    {
+      "timestamp": "2026-02-09T12:36:02.101350",
+      "equity": 971075.838100001
+    },
+    {
+      "timestamp": "2026-02-09T12:56:23.576531",
+      "equity": 970961.2505500008
+    },
+    {
+      "timestamp": "2026-02-09T13:16:36.384004",
+      "equity": 970377.8035500008
+    },
+    {
+      "timestamp": "2026-02-09T13:37:02.019635",
+      "equity": 969879.1525500007
+    },
+    {
+      "timestamp": "2026-02-09T13:58:41.984087",
+      "equity": 967131.2105500008
+    },
+    {
+      "timestamp": "2026-02-09T14:18:52.692092",
+      "equity": 966161.9827500007
+    },
+    {
+      "timestamp": "2026-02-09T14:39:34.294071",
+      "equity": 967363.7539250007
+    },
+    {
+      "timestamp": "2026-02-09T14:59:57.545973",
+      "equity": 969362.5793500006
+    },
+    {
+      "timestamp": "2026-02-09T15:20:23.363861",
+      "equity": 970940.7393500006
+    },
+    {
+      "timestamp": "2026-02-09T15:40:44.933545",
+      "equity": 970506.9730500007
+    },
+    {
+      "timestamp": "2026-02-10T09:35:07.116523",
+      "equity": 974064.1306000007
+    },
+    {
+      "timestamp": "2026-02-10T09:55:34.901572",
+      "equity": 973614.9304750008
+    },
+    {
+      "timestamp": "2026-02-10T10:16:05.416034",
+      "equity": 973945.6931000007
+    },
+    {
+      "timestamp": "2026-02-10T10:36:33.809357",
+      "equity": 972869.1581000008
+    },
+    {
+      "timestamp": "2026-02-10T10:57:14.971831",
+      "equity": 973571.0610500008
+    },
+    {
+      "timestamp": "2026-02-10T11:17:43.833889",
+      "equity": 973389.0610500008
+    },
+    {
+      "timestamp": "2026-02-10T12:41:43.488448",
+      "equity": 971690.2337500006
+    },
+    {
+      "timestamp": "2026-02-10T13:02:20.142575",
+      "equity": 971420.2575000005
+    },
+    {
+      "timestamp": "2026-02-10T13:22:57.152697",
+      "equity": 971112.8990250005
+    },
+    {
+      "timestamp": "2026-02-10T13:43:36.793880",
+      "equity": 970134.3742750005
+    },
+    {
+      "timestamp": "2026-02-10T14:04:13.302030",
+      "equity": 970714.6892750005
+    },
+    {
+      "timestamp": "2026-02-10T14:38:13.282406",
+      "equity": 970725.0582750004
+    },
+    {
+      "timestamp": "2026-02-10T15:09:05.473266",
+      "equity": 969940.6234750005
+    },
+    {
+      "timestamp": "2026-02-10T15:29:51.032877",
+      "equity": 969268.1160250005
+    },
+    {
+      "timestamp": "2026-02-11T09:35:37.636388",
+      "equity": 970146.2107000006
+    },
+    {
+      "timestamp": "2026-02-11T09:56:04.564661",
+      "equity": 967963.6197500007
+    },
+    {
+      "timestamp": "2026-02-11T10:16:34.011950",
+      "equity": 968906.2136250007
+    },
+    {
+      "timestamp": "2026-02-11T10:37:03.438967",
+      "equity": 972119.4036250005
+    },
+    {
+      "timestamp": "2026-02-11T10:57:32.453985",
+      "equity": 971313.4621250007
+    },
+    {
+      "timestamp": "2026-02-11T11:18:02.741975",
+      "equity": 970294.5133250006
+    },
+    {
+      "timestamp": "2026-02-11T11:38:31.527940",
+      "equity": 968514.6419750007
+    },
+    {
+      "timestamp": "2026-02-11T11:59:03.010786",
+      "equity": 968531.2132250007
+    },
+    {
+      "timestamp": "2026-02-11T12:19:30.137075",
+      "equity": 968996.3969250007
+    },
+    {
+      "timestamp": "2026-02-11T12:39:58.656421",
+      "equity": 970107.9769250007
+    },
+    {
+      "timestamp": "2026-02-11T13:00:26.511601",
+      "equity": 970335.9269250007
+    },
+    {
+      "timestamp": "2026-02-11T13:20:54.752611",
+      "equity": 970955.0069250007
+    },
+    {
+      "timestamp": "2026-02-11T16:49:03.950576",
+      "equity": 968950.3801250007
+    },
+    {
+      "timestamp": "2026-02-12T09:37:32.228479",
+      "equity": 964500.5665500007
+    },
+    {
+      "timestamp": "2026-02-12T09:58:02.060237",
+      "equity": 965231.2556500008
+    },
+    {
+      "timestamp": "2026-02-12T10:18:29.833567",
+      "equity": 962001.5338000008
+    },
+    {
+      "timestamp": "2026-02-12T10:39:37.827625",
+      "equity": 961886.5480250008
+    },
+    {
+      "timestamp": "2026-02-12T11:00:07.898574",
+      "equity": 961058.0570250009
+    },
+    {
+      "timestamp": "2026-02-12T11:20:36.040200",
+      "equity": 956985.0619500009
+    },
+    {
+      "timestamp": "2026-02-12T11:41:02.669492",
+      "equity": 959335.1765000009
+    },
+    {
+      "timestamp": "2026-02-12T12:01:30.749148",
+      "equity": 958899.8858750009
+    },
+    {
+      "timestamp": "2026-02-12T12:21:58.033127",
+      "equity": 958707.9466250008
+    },
+    {
+      "timestamp": "2026-02-12T12:42:25.059882",
+      "equity": 958117.3660250008
+    },
+    {
+      "timestamp": "2026-02-12T13:02:51.244747",
+      "equity": 956725.4006750009
+    },
+    {
+      "timestamp": "2026-02-12T13:23:18.489762",
+      "equity": 954588.962425001
+    },
+    {
+      "timestamp": "2026-02-12T13:43:45.751282",
+      "equity": 952686.298875001
+    },
+    {
+      "timestamp": "2026-02-12T14:04:14.066497",
+      "equity": 951605.342350001
+    },
+    {
+      "timestamp": "2026-02-12T14:24:42.309059",
+      "equity": 944610.391800001
+    },
+    {
+      "timestamp": "2026-02-12T14:45:10.068204",
+      "equity": 944570.0718000012
+    },
+    {
+      "timestamp": "2026-02-12T15:07:58.855334",
+      "equity": 946250.5194750011
+    },
+    {
+      "timestamp": "2026-02-12T15:28:26.124749",
+      "equity": 946277.1890000012
+    },
+    {
+      "timestamp": "2026-02-13T09:53:17.731655",
+      "equity": 940694.2085250015
+    },
+    {
+      "timestamp": "2026-02-13T10:13:50.139605",
+      "equity": 938351.7788750016
+    },
+    {
+      "timestamp": "2026-02-13T10:34:21.396655",
+      "equity": 938209.2288750017
+    },
+    {
+      "timestamp": "2026-02-13T10:54:55.885875",
+      "equity": 940476.3289750016
+    },
+    {
+      "timestamp": "2026-02-13T11:15:29.490431",
+      "equity": 938117.2481250016
+    },
+    {
+      "timestamp": "2026-02-13T11:35:55.339330",
+      "equity": 936834.6181250017
+    },
+    {
+      "timestamp": "2026-02-13T11:56:22.261729",
+      "equity": 938562.8039500015
+    },
+    {
+      "timestamp": "2026-02-13T12:16:48.228415",
+      "equity": 938736.8139500016
+    },
+    {
+      "timestamp": "2026-02-13T12:37:14.714929",
+      "equity": 938501.4517500016
+    },
+    {
+      "timestamp": "2026-02-13T13:18:09.627623",
+      "equity": 937562.0236750016
+    },
+    {
+      "timestamp": "2026-02-13T13:38:41.912060",
+      "equity": 937435.3204250016
+    }
+  ],
+  "initial_cash": 1000000.0,
+  "current_prices": {
+    "OGDC": 292.44,
+    "NRL": 423.89,
+    "PPL": 233.5,
+    "SYS": 146.17,
+    "PSO": 453.8,
+    "DGKC": 214.32,
+    "FFC": 577.9,
+    "MARI": 685.5,
+    "SEARL": 116.0,
+    "GAL": 515.06,
+    "CNERGY": 7.88,
+    "PRL": 36.0,
+    "SNGP": 108.24,
+    "MEBL": 482.74,
+    "GHNI": 950.0,
+    "FCCL": 54.69,
+    "PAEL": 54.0,
+    "SAZEW": 2346.79,
+    "EFERT": 218.25,
+    "HUBC": 221.73,
+    "AIRLINK": 177.15,
+    "LUCK": 461.5,
+    "SSGC": 32.55,
+    "CPHL": 90.26,
+    "MLCF": 110.9,
+    "ATRL": 838.0,
+    "ENGROH": 287.01,
+    "GLAXO": 414.0,
+    "MTL": 558.96,
+    "FFL": 19.58
+  },
+  "session_start_time": "2026-01-26T01:39:23.284131"
+}

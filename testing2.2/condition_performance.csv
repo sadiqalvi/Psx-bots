@@ -1,0 +1,11 @@
+Condition,Wins,Losses,Win_Rate_%,Avg_PnL
+Mu_Norm,0,0,0,0
+MACD_Norm,0,0,0,0
+Gap_Up,0,0,0,0
+RSI_Norm,0,0,0,0
+StochRSI_Norm,0,0,0,0
+MFI_Norm,0,0,0,0
+ATR_Score,0,0,0,0
+BB_PctB_Norm,0,0,0,0
+Liquidity_Score,0,0,0,0
+OBV_Score,0,0,0,0

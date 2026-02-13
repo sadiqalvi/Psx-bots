@@ -1,0 +1,16 @@
+{
+  "Mu_Norm": 3.634,
+  "MACD_Norm": 3.769,
+  "Gap_Up": 0.5,
+  "RSI_Norm": 3.567,
+  "StochRSI_Norm": 3.126,
+  "MFI_Norm": 1.965,
+  "ATR_Score": 3.363,
+  "BB_PctB_Norm": 5.032,
+  "Liquidity_Score": 3.788,
+  "OBV_Score": 0.5,
+  "Mu_21d": 0.1,
+  "Sigma_21d": 0.1,
+  "Total_Score": 0.5,
+  "Sigma_Score": 2.574
+}
