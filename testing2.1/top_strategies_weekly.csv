@@ -1,0 +1,4 @@
+Condition,Wins,Losses,Win_Rate_%,Avg_PnL
+BB_Breakout,1,0,100.0,1301.8
+C_RSI_Bullish,1,2,33.33,-2038.44
+C_5d_Positive_Momentum,1,4,20.0,-1362.59
