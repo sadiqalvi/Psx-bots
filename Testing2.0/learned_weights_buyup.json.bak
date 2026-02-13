@@ -1,0 +1,18 @@
+{
+  "C_SMA3_gt_SMA20": 1.2,
+  "C_SMA20_gt_SMA50": 0.5,
+  "C_Ret5d_positive": 2.0,
+  "C_5d_Positive_Momentum": 2.0,
+  "C_ATR_not_too_high": 0.1,
+  "C_Volume_gt_250k": 0.8,
+  "C_Positive_Volume_Spike": 1.5,
+  "C_Price_in_range": 0.1,
+  "C_RSI_Bullish": 1.2,
+  "MACD_Bullish": 1.1,
+  "BB_Breakout": 2.0,
+  "StochRSI_Bull": 0.9,
+  "OBV_Positive": 1.5,
+  "Gap_Up": 0.8,
+  "Mu_21d": 0.1,
+  "Sigma_21d": 0.1
+}

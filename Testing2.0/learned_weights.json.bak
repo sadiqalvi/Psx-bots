@@ -1,0 +1,22 @@
+{
+  "C_SMA3_gt_SMA20": 2.0,
+  "C_SMA20_gt_SMA50": 2.0,
+  "C_Ret5d_in_range": 0.1656,
+  "C_Ret5d_positive": 2.0,
+  "C_5d_Positive_Momentum": 2.0,
+  "C_ATR_not_too_high": 2.0,
+  "C_Volume_gt_250k": 2.0,
+  "C_Positive_Volume_Spike": 0.05,
+  "C_3d_Volume_Spike": 0.6867,
+  "C_Price_in_range": 2.0,
+  "C_Intraday_Up": 2.0,
+  "C_RSI_neutral": 1.0111,
+  "C_RSI_Bullish": 10.3195,
+  "MACD_Bullish": 328.1536,
+  "BB_Breakout": 569.6992,
+  "StochRSI_Bull": 2.0,
+  "OBV_Positive": 10.3195,
+  "Gap_Up": 0.7465,
+  "Mu_21d": 0.1006139209749239,
+  "Sigma_21d": 0.10641500965943855
+}

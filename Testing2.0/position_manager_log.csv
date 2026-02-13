@@ -1,0 +1,3 @@
+Timestamp,Symbol,Action,Qty,Price,Value,Reason,Regime,Tier,Chosen_Strategy,Chosen_Score,Buy_Date,Buy_Price,Days_Held,Unrealized_Pct,ATR,Trailing_Stop,Order_ID,Fill_Status
+2026-01-27T05:18:36.824998,ENGROH,STOP_SELL,309.0,268.75,83043.75,Trailing_Stop_Hit(269.3981),BEAR,PAUSE,nan,0.0,2026-01-26 00:00:00,277.73,1,-0.03233356137255614,,,,
+2026-01-27T06:19:40.730417,EFERT,STOP_SELL,336.0,247.25,83076.0,Trailing_Stop_Hit(247.4276),BEAR,PAUSE,nan,0.0,2026-01-26 00:00:00,255.08,1,-0.030696252156186342,,,,
