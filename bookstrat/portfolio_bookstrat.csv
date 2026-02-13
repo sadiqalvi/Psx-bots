@@ -1,0 +1,4 @@
+Symbol,Buy_Date,Buy_Price,Qty,Trailing_Stop,Take_Target1,Take_Ratio1,Remaining_Qty,Highest_Price,Chosen_Strategy,Chosen_Score
+SAZEW,2026-02-12,2340.0,7.0,2269.8,2503.8,0.5,7.0,,,
+CPHL,2026-02-12,89.89,631.0,88.459643,96.1823,0.5,631.0,,,
+ENGROH,2026-02-13,288.7,372.0,280.454286,308.909,0.5,372.0,,,
